@@ -1,4 +1,5 @@
 # PRD Testing Guide & Instructions
+(Document Last Updated: 12 August 2026 at 15:53
 
 Welcome to the testing guide for the **Parish Records Database**. This document outlines how we test new updates, bug fixes, and features to ensure everything runs smoothly before going live. Firstly, We'd like to thank you for your time and help in contributing to PRD!
 
@@ -27,13 +28,13 @@ Once you have finished testing an issue, please update the checklist at the top 
 1. Please go to the relevant **GitHub Issue/Feature Request**.
 2. Please edit the description and check off your name next to the relevant step/status, for example, in the case of ***Bugs***:
 
-   - `[x] **Fix/Code:** _(action allocated to)_ [@greenlanegreb]
-   - `[x] **Test/Verify:** _(action allocated to)_ [@katherinehuk]
-   - `[x] **Test[s] Failed:** _(action allocated to)_ [@greenlanegreb] **OR**
-   - `[x] **Test[s] Passed** _(action allocated to)_ [@greenlanegreb]
+   `[x] **Fix/Code:** _(action allocated to)_ [@greenlanegreb]
+   `[x] **Test/Verify:** _(action allocated to)_ [@katherinehuk]
+   `[x] **Test[s] Failed:** _(action allocated to)_ [@greenlanegreb] **OR**
+   `[x] **Test[s] Passed** _(action allocated to)_ [@greenlanegreb]
 
-3. **If your test[s] pass[es]:** Please check the `Test Passed` box by putting in an X into the [] and untick the `Test/Verify` box.
-4. **If your test[s] fail[s]:** Please check the `Test Failed` box, please leave a comment detailing what went wrong and/or (or attach a screenshot using our Bug Report template), and hand it back over for code adjustments.
+3. **If your test[s] pass[es]:** Please check the `Test Passed` box by putting in an X into the [] and untick the `Test/Verify` box. Please **also** add the black "Test Passed" Label.
+4. **If your test[s] fail[s]:** Please check the `Test Failed` box, please leave a comment detailing what went wrong and/or (or attach a screenshot using our Bug Report template). Please **also** add the black "Test Failed" Label.
 5. If you get an error please include any relevant log entry from `/logs/error_structured.log` and, if there is any additional information available from the
 
 `Admin -> Site Settings -> Error Log tab` whilst searching for any unique error ID provided, please include that too.
