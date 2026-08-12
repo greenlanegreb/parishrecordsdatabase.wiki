@@ -1,0 +1,31 @@
+# PRD Testing Guide & Instructions
+
+Welcome to the testing guide for the **Parish Records Database**. This document outlines how we test new updates, bug fixes, and features to ensure everything runs smoothly before going live. Firstly, We'd like to thank you for your time and help in contributing to PRD!
+
+---
+
+## 1. Before You Test (Prerequisites)
+* **Environment:** Make sure you are testing on the correct staging or local URL.
+* **Access:** Ensure you are logged in with the correct user role (e.g., Administrator vs. Volunteer) depending on what you are testing.
+* **Check the Issue:** Look at the GitHub Issue assigned to the task to understand what specific fix or feature is being evaluated.
+
+---
+
+## 2. Standard Testing Checklist
+When you are ready to test a ticket, run through these standard steps:
+
+- [ ] **Functional Test:** Does the feature or fix do what it is supposed to do? 
+- [ ] **Edge Cases:** What happens if you leave fields blank, enter invalid data, or try to break it?
+- [ ] **UI / Visual Check:** Does it look correct on both desktop and mobile? (Check for overlapping text or misaligned buttons).
+- [ ] **Permissions Check:** Can a standard user access this, or is it properly restricted?
+
+---
+
+## 3. How to Report Back (The Sign-Off)
+Once you have finished testing an issue, update the checklist at the top of the GitHub Issue:
+
+1. Go to the relevant **GitHub Issue**.
+2. Edit the description and check off your name next to the testing step:
+   - `[x] **Test/Verify:** @Katherine` (or @greenlanegreb)
+3. **If it passes:** Leave a quick comment saying `"Tested and verified working!"` and close the issue.
+4. **If it fails:** Uncheck the box, leave a comment detailing what went wrong (or attach a screenshot using our Bug Report template), and hand it back over for code adjustments.
