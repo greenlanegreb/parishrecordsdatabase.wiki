@@ -21,11 +21,21 @@ When you are ready to test a ticket, run through these standard steps:
 
 ---
 
-## 3. How to Report Back (The Sign-Off)
-Once you have finished testing an issue, update the checklist at the top of the GitHub Issue:
+## 3. How to Report Back
+Once you have finished testing an issue, please update the checklist at the top of the GitHub Issue:
 
-1. Go to the relevant **GitHub Issue**.
-2. Edit the description and check off your name next to the testing step:
-   - `[x] **Test/Verify:** @Katherine` (or @greenlanegreb)
-3. **If it passes:** Leave a quick comment saying `"Tested and verified working!"` and close the issue.
-4. **If it fails:** Uncheck the box, leave a comment detailing what went wrong (or attach a screenshot using our Bug Report template), and hand it back over for code adjustments.
+1. Please go to the relevant **GitHub Issue/Feature Request**.
+2. Please edit the description and check off your name next to the relevant step/status, for example, in the case of ***Bugs***:
+
+   - `[x] **Fix/Code:** _(action allocated to)_ [@greenlanegreb]
+   - `[x] **Test/Verify:** _(action allocated to)_ [@katherinehuk]
+   - `[x] **Test[s] Failed:** _(action allocated to)_ [@greenlanegreb] **OR**
+   - `[x] **Test[s] Passed** _(action allocated to)_ [@greenlanegreb]
+
+3. **If your test[s] pass[es]:** Please check the `Test Passed` box by putting in an X into the [] and untick the `Test/Verify` box.
+4. **If your test[s] fail[s]:** Please check the `Test Failed` box, please leave a comment detailing what went wrong and/or (or attach a screenshot using our Bug Report template), and hand it back over for code adjustments.
+5. If you get an error please include any relevant log entry from `/logs/error_structured.log` and, if there is any additional information available from the
+
+`Admin -> Site Settings -> Error Log tab` whilst searching for any unique error ID provided, please include that too.
+
+Taking these steps greatly helps us with fixing issues. Thank you again for your assistance.
