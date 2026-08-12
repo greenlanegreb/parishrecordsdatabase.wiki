@@ -45,3 +45,5 @@ When filling out the bug report, please include as much detail as possible:
 - **Test Status Labels** Please use the correct label for the **`test status`** i.e. `test-status: on-test`, `test-status: passed` or `test-status: failed`. One one tag in the `test status` category should be attributed.
 
 _You can remember this stage by using the mnemonic `**APT**`!_
+
+Taking these steps greatly helps us with fixing issues. Thank you again for your assistance.
