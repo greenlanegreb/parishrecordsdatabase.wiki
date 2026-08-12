@@ -1,6 +1,6 @@
 # How to Report a Bug
 
-Welcome! If something isn't working right in **PRD**, kindly reporting it quickly and accurately helps us get it fixed faster. 
+Welcome! If something isn't working right in **PRD**, kindly reporting it quickly and accurately helps us get it fixed faster. We'd like to thank you for your time and help in contributing to PRD!
 
 Please follow this guide when submitting a bug report.
 
