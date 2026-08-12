@@ -1,3 +1,5 @@
-Welcome to the parishrecordsdatabase wiki!
+# Welcome to the PRD wiki!
 
-We'll be updating this over the course of time.
+We'll be updating this over the course of time. For now, you can find a handy howto for performing tests. 
+
+Thank you.
