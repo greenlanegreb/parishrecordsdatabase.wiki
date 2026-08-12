@@ -26,13 +26,13 @@ When filling out the bug report, please include as much detail as possible:
 - **Who is doing what?** Use the checklist at the top (and please update it by placing/removing the X in the relevant box) to indicate the stage and action i.e. who is tackling the fix and who is testing it:
 
 
-   `[x] **Fix/Code:** _(action allocated to)_ [@greenlanegreb]
+   [x] **Fix/Code:** _(action allocated to)_ [@greenlanegreb]
 
-   `[x] **Test/Verify:** _(action allocated to)_ [@katherinehuk]
+   [x] **Test/Verify:** _(action allocated to)_ [@katherinehuk]
 
-   `[x] **Test[s] Failed:** _(action allocated to)_ [@greenlanegreb] **OR**
+   [x] **Test[s] Failed:** _(action allocated to)_ [@greenlanegreb] **OR**
 
-   `[x] **Test[s] Passed** _(action allocated to)_ [@greenlanegreb]
+   [x] **Test[s] Passed** _(action allocated to)_ [@greenlanegreb]
 
 ---
 
