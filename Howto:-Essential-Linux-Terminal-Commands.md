@@ -338,13 +338,40 @@ cp -r mydirectory mydirectory.bk
 
 _This would create a copy of the directory mydirectory called mydirectory.bk in the same directory as where you run the command. You could later delete your changes and rename your backup directory to revert your changes. We have more information about deleting, renaming and moving files and directories later._
 
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
+
 ---
 
-## 14. `rm` - Delete a File or Directory - Use Extreme Caution
+## 14. `mv` - Move or Rename Files & Directories
+
+If you want to move a file you can do 
+
+Example 29: 
+
+```bash
+mv old_filename.log new_filename.log
+```
+_This takes old_filename.log and renames it instantly to new_filename.log right where it lives._ You can combine this with a specific new path in order to have the file live in a new place._
+
+Example 30: 
+
+```bash
+mv old_filename.log newdirectory/new_filename.log
+```
+
+_This takes old_filename.log and renames it instantly to new_filename.log but also moves it to a directory called `newdirectory` within the directory where `old_filename.log` used to live._
+
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command but particular care must be taken here, particularly if you are using an absolute path to reach a file or a directory **and** you are moving and/or renaming the file or directory at the same time. Crucially - the first part of the command would be the path to the old file, the second part is the path to the new file. If you are not moving the file, you don't need to provide the path for the second part of the command. If you are renaming the file within the directory you are working in, you don't need a path for either part of the command.
+
+If you want to rename a directory, it works in exactly the same way. We never use `-r` (recursive) with `mv` (move) like we use `r` when we copy or delete.
+
+---
+
+## 15. `rm` - Delete a File or Directory - Use Extreme Caution
 
 Sometimes you may need to delete a file. Please always be very cautious when doing so as you may not be able to recover the file later. You can do: 
 
-Example 29: 
+Example 31: 
 
 ```bash
 rm myfile.php
@@ -354,7 +381,7 @@ _This will irreversibly delete myfile.php and you won't be able to get the file 
 
 If you want to `rm` (delete) a directory, you can do: 
 
-Example 30:
+Example 32:
 
 ```bash
 rm -r mydirectory
@@ -363,7 +390,7 @@ _This will irreversibly delete mydirectory and everything inside it including ot
 
 Sometimes, files and directories have to be force-deleted. We would recommend that if you not experienced you take advice from somebody with more experience before ever contemplating running this command. We have provided it for completeness, however. You would do: 
 
-Example 31:
+Example 33:
 
 ```bash
 rm -rf mydirectory
@@ -373,10 +400,11 @@ _This will irreversibly delete mydirectory and everything inside it including ot
 
 or 
 
-Example 32:
+Example 34:
 
 ```bash
 rm -f myfile.php
 ```
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
 
 ---
