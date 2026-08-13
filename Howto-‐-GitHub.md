@@ -42,7 +42,7 @@ The `main` branch of a GitHub project is usually the stable version of a project
 
 ### 2.5. markdown/.md
 
-Markdown is a computer language that assists with the writing of documents such as this how-to. GitHub uses it's own version of Markdown with some additional functionality (known as extended functionality). Markdown files end with the .md file extension. Examples in our project include [CONTRIBUTING.md](https://github.com/greenlanegreb/parishrecordsdatabase?tab=contributing-ov-file) and [README.md](https://github.com/greenlanegreb/parishrecordsdatabase#). The file names don't need to be in capitals, this just makes them stand out! Markdown, more widely, works very closely with HTML, XHTML and CSS and is largely concerned with the presentation of content, such as the content in this how-to, to the person reading this how-to, in this case, that's you!
+Markdown is a computer language that assists with the writing of documents such as this how-to. GitHub uses it's own version of Markdown with some additional functionality (known as extended functionality). Markdown files end with the .md file extension. Examples in our project include [CONTRIBUTING.md](https://github.com/greenlanegreb/parishrecordsdatabase?tab=contributing-ov-file) and [README.md](https://github.com/greenlanegreb/parishrecordsdatabase/blob/main/README.md). The file names don't need to be in capitals, this just makes them stand out! Markdown, more widely, works very closely with HTML, XHTML and CSS and is largely concerned with the presentation of content, such as the content in this how-to, to the person reading this how-to, in this case, that's you!
 
 ---
 
