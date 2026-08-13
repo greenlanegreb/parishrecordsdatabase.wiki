@@ -24,7 +24,7 @@ GitHub Branches can be created on the fly and allow for experimentation with cod
 
 ### 2.2. Branch-and-Review Workflow
 
-branch-and-review workflows are enforced by code `repository` Admins when the Admin wants to facilitate the wider community providing suggested code fixes or improvements without blindly merging (mixing) the code that works with code that might not. When a person contributes a fix or improvement through the code they edit or write, that code must be committed to a new branch, often matching the `Issue` number. GitHub then links together the proposed fix at the time that it is accepted as the result of a `Pull Request` (a PR).
+Branch-and-Review Workflows are enforced by code `repository` Admins when the Admin wants to facilitate the wider community providing suggested code fixes or improvements without blindly merging (mixing) the code that works with code that might not. When a person contributes a fix or improvement through the code they edit or write, that code must be committed to a new branch, often matching the `Issue` number. GitHub then links together the proposed fix at the time that it is accepted as the result of a `Pull Request` (a PR).
 
 ---
 
