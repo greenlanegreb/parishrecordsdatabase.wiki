@@ -338,7 +338,26 @@ cp -r mydirectory mydirectory.bk
 
 _This would create a copy of the directory mydirectory called mydirectory.bk in the same directory as where you run the command. You could later delete your changes and rename your backup directory to revert your changes. We have more information about deleting, renaming and moving files and directories later._
 
-Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
+If you would like to cp a file or a directory and you would like the copy to live elsewhere, you would provide the full or relative path within the second part of the command, presuming you are working from the directory where the file or directory lives. 
+
+For example:
+
+Example 29: 
+
+```bash
+cp -r myfile newdirectory/myfile.bk
+```
+
+or
+
+Example 30: 
+
+```bash
+cp -r mydirectory newdirectory
+```
+_This would copy `mydirectory`, and everything in it, (owing to the `-r` command), to a directory inside `newdirectory`._
+
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command. If you wanted to perform a copy from outside of the directory where the file or directory you are working on lives, you need to take extra care. To target the file or directory that you want to copy, from outside of the directory where the file or directory lives, you'd want to alter the first part of the command (before the space) by adding the path at the start, followed by the file, if you are copying a file.
 
 ---
 
@@ -346,14 +365,14 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 If you want to move a file you can do 
 
-Example 29: 
+Example 31: 
 
 ```bash
 mv old_filename.log new_filename.log
 ```
 _This takes old_filename.log and renames it instantly to new_filename.log right where it lives._ You can combine this with a specific new path in order to have the file live in a new place._
 
-Example 30: 
+Example 32: 
 
 ```bash
 mv old_filename.log newdirectory/new_filename.log
@@ -371,7 +390,7 @@ If you want to rename a directory, it works in exactly the same way. We never us
 
 Sometimes you may need to delete a file. Please always be very cautious when doing so as you may not be able to recover the file later. You can do: 
 
-Example 31: 
+Example 33: 
 
 ```bash
 rm myfile.php
@@ -381,7 +400,7 @@ _This will irreversibly delete myfile.php and you won't be able to get the file 
 
 If you want to `rm` (delete) a directory, you can do: 
 
-Example 32:
+Example 34:
 
 ```bash
 rm -r mydirectory
@@ -390,7 +409,7 @@ _This will irreversibly delete mydirectory and everything inside it including ot
 
 Sometimes, files and directories have to be force-deleted. We would recommend that if you not experienced you take advice from somebody with more experience before ever contemplating running this command. We have provided it for completeness, however. You would do: 
 
-Example 33:
+Example 35:
 
 ```bash
 rm -rf mydirectory
@@ -400,7 +419,7 @@ _This will irreversibly delete mydirectory and everything inside it including ot
 
 or 
 
-Example 34:
+Example 36:
 
 ```bash
 rm -f myfile.php
