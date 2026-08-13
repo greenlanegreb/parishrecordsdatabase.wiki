@@ -340,7 +340,7 @@ _This would create a copy of the directory mydirectory called mydirectory.bk in 
 
 ---
 
-## 13. `rm` - Delete a File or Directory - Use Extreme Caution
+## 14. `rm` - Delete a File or Directory - Use Extreme Caution
 
 Sometimes you may need to delete a file. Please always be very cautious when doing so as you may not be able to recover the file later. You can do: 
 
