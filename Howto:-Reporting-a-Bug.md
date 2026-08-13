@@ -4,6 +4,8 @@ Welcome! If something isn't working right in **PRD**, kindly reporting it quickl
 
 Please follow this guide when submitting a bug report.
 
+As with all of PRD's Howto articles and other documentation, if you consider that something is confusing or missing, please check for an existing [issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues), if your issue is not already covered, please [raise a new issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues) by selecting the Documentation Option and we'll do our best to resolve it.
+
 ---
 
 ## 1. Before You Report
