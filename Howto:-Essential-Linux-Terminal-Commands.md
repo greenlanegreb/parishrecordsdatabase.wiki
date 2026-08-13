@@ -6,7 +6,7 @@ This guide is for people who are new to a Linux Terminal and it is designed to a
 
 Where you see a `#` within an example code block, it means that it's a comment designed to help you in your understanding. It's not part of the command and you're not supposed to put it in terminal! It shouldn't cause any harm though. Anything part of comments is coloured in a lighter grey/gray colour.
 
-Thanks to the wonderful Github implementation of the Markdown language (that this article is written in), you can either read the whole howto, if you'd like to, or you can jump to the relevant section that interests you or where you are looking for a refresher.
+Thanks to the wonderful Github implementation of the Markdown language (that this article is written in), you can either read the whole howto, if you'd like to, or you can jump to the relevant section that interests you or where you are looking for a refresher from the "pages" block (that is on the top right of this guide, on a desktop computer using a Web Browser). I'm not sure where it is on a mobile or a tablet device yet!
 
 As with all of PRD's Howto articles and other documentation, if you feel that something is confusing or missing, please raise an issue in the correct category (just like you can do with bugs and feature requests and we'll do our best to come up with a resolution.
 
@@ -49,30 +49,116 @@ pwd
 
 ## 4. `cat` - Concatenate & Display Files
 
-What it does: Dumps the entire contents of a file straight onto your screen. Great for quick checks of small configuration files.
+What it does: Dumps the entire contents of a file straight onto your screen. Great for quick checks of small configuration files. Want to do it with a big file? Sure, you can, but we've got you covered in the Cat and Grep section, further down!
 
 Example 6:
 
 ```bash
-cat config.local.php # would print out the entire contents of `config.local.php` 
-# to your terminal screen - presuming that you are in the 
-# directory where config.local.php lives.  
+cat config.local.php 
 ```
+
+_This would print out the entire contents of `config.local.php` to your terminal screen - presuming that you are in the directory where config.local.php lives._  
+
 If you are not in the directory where `config.local.php` lives, you can chain the correct number of `../` 
-to your command or use the absolute path.
+to your command or use the absolute path. One `../` per directory you want to go up to reach the file and where it actually lives.
 
 Example 7:
 
 ```bash
-cat ../config.local.php # would print out the entire contents of `config.local.php` 
-to your terminal screen from one directory below where config.local.php lives.  
+cat ../config.local.php
 ```
-or
+_This would print the `config.local.php to your terminal screen when run from one directory below where config.local.php lives._
+
+**or**
 
 Example 8:
 
 ```bash
-cat /home/khammondssh2/web/prd/config.local.php # would print out the entire contents 
-of `config.local.php` to your terminal screen regardless of where you are at the time you run the command.  
-```
+cat /home/khammondssh2/web/prd/config.local.php
+``` 
 
+_This would print out the entire contents of `config.local.php` to your terminal screen regardless of where you are at the time you run the command because it uses the *absolute* (full) path._
+
+---
+
+## 5. `ls` - List Directory Contents
+
+What it does: Shows you what files and folders are in your current location.
+
+Example 9:
+
+```bash
+ls
+``` 
+
+_This would list out *non-hidden* files in the directory where you are currently sitting._
+
+You could also do: 
+
+Example 9:
+
+```bash
+ls ../
+``` 
+
+_This would list out *non-hidden* files in the directory one above where you are currently sitting. You could use multiple `../`, for example `../../../` to `ls` out the directory three directories above where you are sitting, presuming that one exists!_
+
+You could also do:
+
+Example 10:
+
+```bash
+ls /home/khammondssh2/web/prd/
+``` 
+_This would list out *non-hidden* files in the exact directory you want to list out contents for without you having to `cd` (change directory) there first._
+
+if you **want to list out hidden files too**, for example including the file`.gitignore`, you can do:
+
+Example 11:
+
+```bash
+ls -al
+``` 
+_This would list out **hidden and non-hidden** files. You can use `ls -al` in any of the examples in this section instead of just using `ls`._
+
+----
+
+## 6. `grep` - Search Inside Files
+
+What it does: Hunts for a specific keyword or error code inside files.
+
+Example 12:
+
+```bash
+grep "database" error_structured.log
+``` 
+
+_This grep command would find every line containing the word "database" (in small case) within the file error_structured.log. It wouldn't find "Database" though because that has a Capital D._
+
+To Deal with case sensitivity, we can use the `-i` flag and this turns off case matching and would therefore find "Database" and "database" within the file...
+
+Example 12:
+
+```bash
+grep -i "database" error_structured.log
+``` 
+
+As always, we can run a command from a different directory within the Linux Terminal. Here's some further examples: 
+
+Example 13:
+
+```bash
+grep -i "database" ../../logs/error_structured.log
+``` 
+
+_This would find lines with the word "database" or "Database" within the `error_structured.log` file that lives two directories above where you are running the command._
+
+**or** 
+
+```bash
+grep -i "database" /home/khammondssh2/web/prd/logs/error_structured.log
+``` 
+
+_This would find lines with the word "database" or "Database" within the error_structured.log file, that lives within `/logs` when run from any directory._
+
+---
