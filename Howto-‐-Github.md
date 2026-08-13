@@ -24,7 +24,7 @@ A broken feature on PRD/another program or in some other IT context. A bug, for 
 
 ### 2.2. Open Source
 
-A perhaps over-simplified explanation of Open Source is code that is provided for free. It may be in parts, it may, when downloaded as part of a wider collection of code (a repository) function as a full piece of software/a full application. You should be aware, it may be brokent too or not do what you want. Open Source software, although free, does have rules and you should read the license as to what you can and can't do with the code and where you might need to credit the Copyright holder. PRD, for example, is released under the MIT license which means that you must credit the author when you use the code or reuse the code from PRD in another project. Most projects on Github will have a LICENSE.md file. The `md` part stands for `markdown` which is a computer language for displaying files like what you are reading now.
+A perhaps over-simplified explanation of Open Source is code that is provided for free. It may be in parts, it may, when downloaded as part of a wider collection of code (a repository) function as a full piece of software/a full application. You should be aware, it may be broken too or not do what you want. Open Source software, although free, does have rules and you should read the license as to what you can and can't do with the code and where you might need to credit the Copyright holder. PRD, for example, is released under the MIT license which means that you must credit the author when you use the code or reuse the code from PRD in another project. Most projects on Github will have a LICENSE.md file. The `md` part stands for `markdown` which is a computer language for displaying files like what you are reading now.
 
 Big Businesses, perhaps surprisingly at first, also often write open source code and even upload it to Github - some really big names do this. There's a really good reason for this - by sharing it for free, the business not only benefits from publicity and gains good will from the public, they also get more eyes (and minds) to look at their code which helps to identify `bugs` (broken functionality) and security issues. In return for the code being shared for free, the business often benefits from a free fix. You could consider it a code bring-and-share picnic!
 
@@ -88,7 +88,9 @@ When you have coded a fix or want to submit your feature/expanded feature, here 
 
 **Step 1: Make sure you are on your own branch**
 
-Before you push anything, you want to make sure you aren't accidentally trying to push to main. You should be working on your own dedicated branch. Your own dedicated branch should match the ID of the bug or feature request/extension. For example, since all bugs and feature requests are considered to be `issues` by Github, each `issue` gets it's own ID. If there is no issue or feature request and matching ID, please create one first by raising a new issue and selecting the appropriate type of issue. To make sure you are on your own branch, you can do, in the case of issue 42: 
+Before you push anything, you want to make sure you aren't accidentally trying to push to main. You should be working on your own dedicated branch. Your own dedicated branch should match the ID of the bug or feature request/extension. For example, since all bugs and feature requests are considered to be `issues` by Github, each `issue` gets its own ID. If there is no issue or feature request and matching ID, please create one first by raising a new issue and selecting the appropriate type of issue. To make sure you are on your own branch, you can do, in the case of issue 42:
+ 
+<br><br>
 
 Example 2: 
 
@@ -98,10 +100,13 @@ git checkout -b fix-issue-42
 
 _This keeps everything super organized, helps the team instantly connect your code back to the bug report, and lets GitHub automatically link your work to the right ticket!_
 
-<br>
+<br><br>
+
 **Step 2: Push your branch to GitHub**
 
 Once you have saved and committed your changes locally, you push your specific branch up to GitHub using this command:
+
+<br><br>
 
 Example 3: 
 
@@ -112,7 +117,8 @@ _This takes your local branch and uploads an exact copy of it up to GitHub._
 
 What `origin` means: This is just GitHub's nickname on your computer for the main online repository.
 
-<br>
+<br><br>
+
 **Step 3 - Open your Pull Request (Do a PR Request)**
 
 The language gets a little bit confusing here because you might be asking: "Wait, but isn't pulling for me downloading, not saving/uploading?" - `Pull` - in this step - is called `Pull`, from the point of view of the Admin because you are effectively asking the Admin to pull your branch into the `main` branch (the existing code). If you don't do Step 3, the PRD community will never be aware of your fix. It just sits there in limbo annoying you with a friendly message at github.com that you might like to actually do this Step 3, forevermore.
