@@ -10,7 +10,7 @@ Where you see a `#` within an example code block, it means that it's a comment d
 
 Thanks to the wonderful GitHub implementation of the Markdown language (that this article is written in), you can either read the whole howto, if you'd like to, or you can jump to the relevant section that interests you or where you are looking for a refresher from the "pages" block (that is on the top right of this guide, on a desktop computer using a Web Browser). I'm not sure where it is on a mobile or a tablet device yet!
 
-As with all of PRD's Howto articles and other documentation, if you feel that something is confusing or missing, please raise an issue in the correct category (just like you can do with bugs and feature requests and we'll do our best to come up with a resolution.
+As with all of PRD's Howto articles and other documentation, if you feel that something is confusing or missing, please raise an issue and add the blue `Documentation` level - (just like you can do with bugs and feature requests - and we'll do our best to come up with a resolution!
 
 ---
 
