@@ -118,90 +118,108 @@ The PRD project welcomes people who can't code. We just try to put some processe
 
 ## 4. Setting up Github in your Terminal
 
-Before you can type `git pull` or `git push` and it work, your server needs to know where online to look. It doesn't magically know about PRD unless you introduce them!
+4.1. Before you can type `git pull` or `git push` and it work, your server needs to know where online to look. You can do this as follows:
 
-There are two main ways this happens:
+<br><br>
 
-**1. Create an Empty Directory where you want PRD to run from.**
+**4.2. Create an Empty Directory where you want PRD to run from.**
 
 You can do this by using the Linux `mkdir` command from a public-facing website directory, followed by a name of your choice for the directory. For example: 
+
+<br>
 
 Example 1: 
 
 ```bash
 mkdir prd
 ```
+<br><br>
 
-Next, please make sure you cd into your directory. 
+**4.3. `cd` into the Empty Directory that You've Just Created
+
+please make sure you `cd` into your intended directory.**
+
+<br>
 
 Example 2: 
 
 ```bash
 cd prd
 ```
+<br>
 
-**2. Cloning (Downloading the whole house for the first time)**
+**4.4. Cloning (Downloading the whole house for the first time)**
 
 If you are setting up PRD on your server or local computer for the very first time, you "clone" the repository. This downloads the code and automatically links your terminal to the official GitHub project all in one go. You do this by running, **from an empty directory where you want PRD to run from**:
 
+<br>
+
 Example 3: 
+
+<br>
 
 ```bash
 git clone https://github.com/greenlanegreb/parishrecordsdatabase.git
 ```
 _Once you run git clone, it creates a folder on your computer, steps inside it, and silently memorizes that this folder is permanently connected to our GitHub page. That connection is what Git calls origin._
 
-**3. Checking your connection (git remote)**
+**4.5. Checking your connection with `git remote`**
 If you already have the folder on your computer and want to double-check that your terminal is pointing at the right place, you can ask it:
+
+<br>
 
 Example 4: 
 
 ```bash
 git remote -v
 ```
-_This will print out the web addresses your computer is linked to, proving that when you eventually type git pull or git push origin, it knows precisely where to send or fetch the data._
 
-**4. Do You Want to Help Fix Bugs or Provide Code for New or Extended Features?
+<br><br>
+
+_This will print out the web addresses your computer is linked to, proving that when you eventually type git pull or git push origin, it knows precisely where to send or fetch the data._
+<br><br>
+
+**4.6. Do You Want to Help Fix Bugs or Provide Code for New or Extended Features?**
 
 If you just want to download PRD and use it, you don't need to read the rest of this section. However, if you want to provide us with code to fix bugs or to provide new features or extend features, you'll need to perform a few extra steps. 
 
-**5. For Code Contributors Only - You'll Need an Access Token or an SSH Key First 
+**4.7. For Code Contributors Only - You'll Need an Access Token or an SSH Key First**
 
 When you run your `git push` command, GitHub will prompt you to log in or authenticate. This is usually done using one of two methods:
 
-A Personal Access Token (PAT): Think of this like a temporary, secure password you generate on the GitHub website and paste into your terminal instead of your normal account password.
+4.7.1. A Personal Access Token (PAT): Think of this like a temporary, secure password you generate on the GitHub website and paste into your terminal instead of your normal account password.
 
 **or**
 
-An SSH Key: A secure digital handshake set up between your computer and GitHub so you don't have to type a password at all.
+4.7.2. An SSH Key: A secure digital handshake set up between your computer and GitHub so you don't have to type a password at all.
 
-**Option 1 - Personal Access Token (PAT) — Recommended for Beginners**
+**4.8. Option 1 - Personal Access Token (PAT) — Recommended for Beginners**
 
 A Personal Access Token is essentially a secure, temporary password that you generate on the GitHub website to act as a bridge for your terminal. Here is how to create and use one:
 
-1. Please go to GitHub in your browser: 
+4.8.1. Please go to GitHub in your browser: 
 
-2. Please log into your GitHub account, 
+4.8.2. Please log into your GitHub account, 
 
-3. Please click your profile picture in the top-right corner, and go to Settings
+4.8.3. Please click your profile picture in the top-right corner, and go to Settings
 
-4. Next, please find `Developer Settings`: Scroll all the way down the left-hand sidebar to the bottom and click on Developer settings.
+4.8.4. Next, please find `Developer Settings`: Scroll all the way down the left-hand sidebar to the bottom and click on Developer settings.
 
-5. Generate a Token: Click on Personal access tokens -> Tokens (classic) -> Generate new token (classic).
+4.8.5. *Generate a Token:* Click on `Personal Access Tokens` -> `Tokens (classic)` -> `Generate new token (classic)`.
 
-6. Please give the Token a Name & Permissions: Type a quick note in the "Note" box (like PRD Terminal Access). Scroll down and check the box next to repo (this gives the token permission to read and write your code repositories).
+4.8.6. *Please give the Token a Name & Permissions:* Please type a quick note in the "Note" box (e.g. `PRD Terminal Access`). Scroll down and check the box next to repo (this gives the token permission to read and write your code repositories).
 
-7. Generate & Copy: Please scroll to the very bottom and click Generate token. GitHub will show you a long string of letters and numbers. Please copy this token immediately and paste it somewhere safe (like a temporary text file), because GitHub won't show it to you again!
+4.8.7. *Generate & Copy:* Please scroll to the very bottom and click Generate token. GitHub will show you a long string of letters and numbers. Please copy this token immediately and paste it somewhere safe (like a temporary text file), because GitHub won't show it to you again!
 
-8. Use it in your Linux Terminal: The next time your Terminal asks for your password when you run git push, please paste your Personal Access Token instead of your normal password. 
+4.8.8. *Use it in your Linux Terminal:* The next time your Terminal asks for your password when you run git push, please paste your Personal Access Token instead of your normal password. 
 
 _Note: Depending on your Terminal, when you paste it, the characters might look invisible —that is normal security behavior! Just paste it and hit Enter._
 
-**Option 2 - Personal Access Token (PAT) — Recommended for Beginners**
+**4.9. Option 2 - Personal Access Token (PAT) — Recommended for Beginners**
 
 If you plan on doing a lot of coding and don't want to copy-paste tokens every time you push, you can set up an SSH key. This creates a secure, permanent digital handshake between your specific computer and your GitHub account so you never have to type a password again.
 
-1. Please Generate a new SSH key: Please run this command in your terminal **(replacing the placeholder Email Address with your own)**:
+4.9.1. Please Generate a new SSH key: Please run this command in your terminal **(replacing the placeholder Email Address with your own)**:
 
 Example 5: 
 
@@ -211,7 +229,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/my_github_key -c "your-email@example.com"
 
 _Please just hit Enter through all the prompts to accept the default settings._
 
-2. Please Copy your key: You can print your new public key to your terminal screen by running:
+4.9.2. Please Copy your key: You can print your new public key to your terminal screen by running:
 
 Example 6: 
 
@@ -219,7 +237,7 @@ Example 6:
 cat ~/.ssh/my_github_key.pub
 ```
 
-3. You now need to set this up. Please run: 
+4.9.3. You now need to set this up. Please run: 
 
 Example 7: 
 
@@ -227,7 +245,7 @@ Example 7:
 nano ~/.ssh/config
 ```
 
-4. Please paste this inside: 
+4.9.4. Please paste this inside: 
 
 Example 8: 
 
@@ -235,17 +253,17 @@ Example 8:
 Host github.com
   IdentityFile ~/.ssh/my_github_key
 ```
-5. Save and exit by pressing `Ctrl+O` on your keyboard, (That's O for Oscar), next please hit `Enter` on your keyboard, then press `Ctrl+X)` on your keyboard.
+4.9.5. Save and exit by pressing `Ctrl+O` on your keyboard, (That's O for Oscar), next please hit `Enter` on your keyboard, then press `Ctrl+X)` on your keyboard.
 
-6. Please highlight and copy the entire block of text that appears on your screen.
+4.9.6. Please highlight and copy the entire block of text that appears on your screen.
 
-7. Add it to GitHub:
+4.9.7. Add it to GitHub:
 
-7.1. Please go back to GitHub in your browser -> Settings -> SSH and GPG keys (on the left sidebar from a Desktop Website Browser).
+4.9.7.1. Please go back to GitHub in your browser -> Settings -> SSH and GPG keys (on the left sidebar from a Desktop Website Browser).
 
-7.2. Please click `New SSH key`.
+4.9.7.2. Please click `New SSH key`.
 
-7.3. Please give the New SSH key a title (e.g. My Laptop), paste your copied text into the "Key" box, and please click `Add SSH key`.
+4.9.7.3. Please give the New SSH key a title (e.g. My Laptop), paste your copied text into the "Key" box, and please click `Add SSH key`.
 
 Once that is done, your computer and GitHub are officially paired up. Your Terminal will handle authentication silently behind the scenes every single time you push!
 
