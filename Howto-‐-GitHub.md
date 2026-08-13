@@ -16,7 +16,7 @@ As with all of PRD's Howto articles and other documentation, if you feel that so
 
 ## 2. Glossary
 
-### 2.1. branches
+### 2.1. Branches
 
 GitHub Branches can be created on the fly and allow for experimentation with code - that experimentation might be to test a fix or an improvement, or the code working in a different way. New branches are also forced in scenarios where the code `Repository` Admin wants to facilitate the wider community providing suggested code fixes or improvements without blindly merging (mixing) the code that works with code that might not. The first branch in a GitHub Repository is nearly always called `Main` and some projects may only have a `Main` branch in their code repository.
 
