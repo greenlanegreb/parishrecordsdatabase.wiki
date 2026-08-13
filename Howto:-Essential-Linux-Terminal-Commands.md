@@ -179,7 +179,7 @@ _This would allow you to grep for "Database" or "database" and print 10 lines be
 
 ---
 
-## 6. `tail` and `head` - Print the end or the beginning of a file to your screen
+## 7. `tail` and `head` - Print the end or the beginning of a file to your screen
 
 This is particularly useful for log files as you can specify how many lines you want to print out. Log files typically add on their latest entry to the end of the same log file - unless they rotate, zip up the old one and create a new one to save space.
 
