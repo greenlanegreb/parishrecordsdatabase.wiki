@@ -18,9 +18,13 @@ As with all of PRD's Howto articles and other documentation, if you feel that so
 
 ### 2.1. branches
 
+Github Branches can be created on the fly and allow for experimentation with code - that experimentation might be to test a fix or an improvement, or the code working in a different way. New branches are also forced in scenarios where the code `Repository` Admin wants to facilitate the wider community providing suggested code fixes or improvements without blindly merging (mixing) the code that works with code that might not. The first branch in a Github Repository is nearly always called `Main` and some projects may only have a `Main` branch in their code repository.
+
 ---
 
 ### 2.2. branch-and-review workflow
+
+branch-and-review workflows are enforced by code `repository` Admins when the Admin wants to facilitate the wider community providing suggested code fixes or improvements without blindly merging (mixing) the code that works with code that might not. When a person contributes a fix or improvement through the code they edit or write, that code must be committed to a new branch, often matching the `Issue` number. Github then links together the proposed fix at the time that it is accepted as the result of a `Pull Request` (a PR).
 
 ---
 
@@ -32,13 +36,19 @@ A broken feature on PRD/another program or in some other IT context. A bug, for 
 
 ### 2.4. main branch
 
+The `main` branch of a Github project is usually the stable version of a project. PRD use the `main` branch on Github for the newest stable version of PRD.
+
 ---
 
 ### 2.5. markdown/.md
 
+Markdown is a computer language that assists with the writing of documents such as this how-to. Github uses it's own version of Markdown with some additional functionality (known as extended functionality). Markdown files end with the .md file extension. Examples in our project include CONTRIBUTING.md and README.md. The file names don't need to be in capitals, this just makes them stand out! Markdown, more widely, works very closely with HTML, XHTML and CSS and is largely concerned with the presentation of content, such as the content in this how-to, to the person reading this how-to, in this case, that's you!
+
 ---
 
 ### 2.6. merge
+
+A `merge` or `merging` is a term used to describe when two branches of a code repository are bought together. You can think of this as mixing or blending them in some sensible fashion to be decided by the admin and often, as in the case of PRD, the wider community of Contributors are welcome to a say in that.
 
 ---
 
@@ -52,13 +62,21 @@ Big Businesses, perhaps surprisingly at first, also often write open source code
 
 ### 2.8. pulling
 
+Pulling can mean two different things when we talk about Github. The first is when we download a copy of the code from Github to use it - in this context, it's pretty much the same as "downloading the code from the Github code repository and saving it on your server". You might be looking to use the code as an end user, to play with it and make something new, or to help us fix and improve PRD. Please remember PRD is subject to the MIT license which requires the Founder to be credited - whenever you use code from PRD - but - on this basis, it's free to use although donations are welcome but not forced. AI assistance costs a fortune!
+
+The second way that Pulling can be interpreted, and in this case it's more properly described, as a `Pull Request` or a `PR`. This is where a person helps to fix or build in a feature request or extend an existing feature, because we protect the `main` branch of PRD, each person helping us has to create a branch when they upload code to the PRD repo. In order to let Admin's know that a person has submitted code to help, the person helping us needs to, once they've uploaded the code, submit a `Pull Request`. In this context, it's called a Pull Request from the point of view of the codebase repository admin because the person helping us is requesting for their branch to be merged into the `main` branch which would require the Admin to `pull` it. There's more on all of this below.
+
 ---
 
 ### 2.9. pushing
 
+Pushing is the opposite of pulling, in Github speak and it applies to people who are helping us to fix issues, people who are building new features or extending existing features. In order for the code they've written to fix or improve PRD to actually leave their computer in the first place, they have to `push` it to us. They then submit a `Pull Request`. There's more on all of this below.
+
 ---
 
-### 2.10. regressing/regression
+### 2.10. Regressing/Regression
+
+A regression is not dissimilar to what it would mean in standard English. It's generally when code is introduced that is intended to fix or improve something but in fact it introduces more problems at the same time. The affected functionality is considered to have regressed or to be a regression. Attempting to avoid regressions is seen within the PRD community as a mark of mutual respect to all of those who have donated their time and to each other and it is one of the major reasons why anybody `pushing` code to PRD must create their own branch and create a `Pull Request` (A PR). Sometimes regressions are unavoidable and trigger other tasks needing to be undertaken, usually owing to some kind of incompatability between one or more pieces of code and another piece or set of code.
 
 ---
 
@@ -68,13 +86,15 @@ A place where code is stored - Github is one such place that houses repositories
 
 ---
 
-### 2.12. stack traces
+### 2.12. Stack Traces
 
----
+A Stack Trace is a fancy term for one or more paragraphs of text that PRD generates and places in /logs/error_structured.php to record what happened at the time PRD crashed. It tells people that help develop PRD what went wrong and about how PRD interpreted what the end user tried to do. We can use this to fix problems and it's super-helpful to provide it. You only get stack trace, as an end-user, when PRD totally crashes, sometimes something might not work very well but it doesn't crash. In that case, there'll be no stack trace to provide. If you get an error 500 (PHP Server Side Error) or a 405 (Method not Allowed) these typically will record. You can find them, presuming that you can access the Admin -> Site Settings area within PRD when visiting from a browser, within the Site Settings Area under the Error Log tab. Each error generates a unique ID and this can be used to lookup the error. Each error can be expanded to obtain more information. 
+
+If PRD crashes and it no longer looks like PRD at all, then PRD has failed to start. In this case, the stack trace would not come from the PRD log but it would instead come from your own server's error log. In either case, providing it is super helpful when filing a bug report. Your web host can tell you more about how to obtain a copy of the error when it writes to the server's own error log in the rare event that PRD totally crashes.
 
 ### 2.13. Wiki
 
-A Knowledgebase/Help/Guides Section.
+A Wiki is the same as a Knowledgebase/Help/Guides Section - think Wikipedia, for example.
 
 ---
 
