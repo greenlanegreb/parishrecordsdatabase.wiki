@@ -165,6 +165,8 @@ git clone https://github.com/greenlanegreb/parishrecordsdatabase.git
 
 _Once you run git clone, it creates a folder on your computer, steps inside it, and silently memorizes that this folder is permanently connected to our GitHub page. That connection is what Git calls origin._
 
+<br>
+
 **4.5. Checking your connection with `git remote`**
 If you already have the folder on your computer and want to double-check that your terminal is pointing at the right place, you can ask it:
 
@@ -227,6 +229,8 @@ _Note: Depending on your Terminal, when you paste it, the characters might look 
 **4.9. Option 2 - Personal Access Token (PAT) — Recommended for Beginners**
 
 If you plan on doing a lot of coding and don't want to copy-paste tokens every time you push, you can set up an SSH key. This creates a secure, permanent digital handshake between your specific computer and your GitHub account so you never have to type a password again.
+
+<br>
 
 4.9.1. Please Generate a new SSH key: Please run this command in your terminal **(replacing the placeholder Email Address with your own)**:
 
