@@ -304,10 +304,79 @@ Sometimes you may need to create an empty file. To do this, we can create it sim
 
 Example 26: 
 
-`touch myfile.php`
+```bash
+touch myfile.php
+```
 
 _This would create an empty file called myfile.php._
 
 Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
+
+---
+
+## 13. `cp` - Copy
+
+Sometimes you may need to Copy a file or a directory. This can be useful if your not sure about an edit and you want to be able to create a backup and revert your changes later. You can use it for a file like this: 
+
+Example 27: 
+
+```bash
+cp myfile.php myfile.php.bk
+```
+
+_This would create a copy of myfile.php called myfile.php.bk in the same directory as where you run the command. You could later delete your changes and rename your backup file to revert your changes. We have more information about deleting, renaming and moving files and directories later._
+
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command but care should be taken when undertaking file operations such as cp, rm etc.
+
+To `cp` (copy) a directory you can do: 
+
+Example 28: 
+
+```bash
+cp -r mydirectory mydirectory.bk
+```
+
+_This would create a copy of the directory mydirectory called mydirectory.bk in the same directory as where you run the command. You could later delete your changes and rename your backup directory to revert your changes. We have more information about deleting, renaming and moving files and directories later._
+
+---
+
+## 13. `rm` - Delete a File or Directory - Use Extreme Caution
+
+Sometimes you may need to delete a file. Please always be very cautious when doing so as you may not be able to recover the file later. You can do: 
+
+Example 29: 
+
+```bash
+rm myfile.php
+```
+
+_This will irreversibly delete myfile.php and you won't be able to get the file back. Please be very careful._
+
+If you want to `rm` (delete) a directory, you can do: 
+
+Example 30:
+
+```bash
+rm -r mydirectory
+```
+_This will irreversibly delete mydirectory and everything inside it including other directories. It used the `-r` flag which stands for `recursive` - you won't be able to get the directory back. Please be very careful._
+
+Sometimes, files and directories have to be force-deleted. We would recommend that if you not experienced you take advice from somebody with more experience before ever contemplating running this command. We have provided it for completeness, however. You would do: 
+
+Example 31:
+
+```bash
+rm -rf mydirectory
+```
+
+_This will irreversibly delete mydirectory and everything inside it including other directories - and you won't be able to get the directory back. Please be very careful. It used the `f` flag which stands for `force`_
+
+or 
+
+Example 32:
+
+```bash
+rm -f myfile.php
+```
 
 ---
