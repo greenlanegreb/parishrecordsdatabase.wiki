@@ -137,7 +137,7 @@ _This grep command would find every line containing the word "database" (in smal
 
 To Deal with case sensitivity, we can use the `-i` flag and this turns off case matching and would therefore find "Database" and "database" within the file...
 
-Example 12:
+Example 13:
 
 ```bash
 grep -i "database" error_structured.log
@@ -145,7 +145,7 @@ grep -i "database" error_structured.log
 
 As always, we can run a command from a different directory within the Linux Terminal. Here's some further examples: 
 
-Example 13:
+Example 14:
 
 ```bash
 grep -i "database" ../../logs/error_structured.log
@@ -155,10 +155,50 @@ _This would find lines with the word "database" or "Database" within the `error_
 
 **or** 
 
+Example 15:
+
 ```bash
 grep -i "database" /home/khammondssh2/web/prd/logs/error_structured.log
 ``` 
 
 _This would find lines with the word "database" or "Database" within the error_structured.log file, that lives within `/logs` when run from any directory._
+
+---
+
+What if I want Context? 
+
+If you want to print lines before and after the target search term, you can do the following: 
+
+Example 16:
+
+```bash
+grep -Ci 10 "database" /home/khammondssh2/web/prd/logs/error_structured.log
+``` 
+
+_This would allow you to grep for "Database" or "database" and print 10 lines before and after. Please adjust to suit. Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual._
+
+---
+
+## 6. `tail` and `head` - Print the end or the beginning of a file to your screen
+
+This is particularly useful for log files as you can specify how many lines you want to print out. Log files typically add on their latest entry to the end of the same log file - unless they rotate, zip up the old one and create a new one to save space.
+
+Example 17:
+
+```bash
+tail -50 error_structured.log
+``` 
+
+_Prints out the last 50 lines, counting from the bottom of the file, for `error_structured.log`._ 
+
+To do the same, counting from the top and printing out a number of lines at the top (rather than the bottom of the file), you can do:
+
+Example 18:
+
+```bash
+head -50 error_structured.log
+``` 
+
+_Prints out the first 50 lines, counting from the top of the file, for `error_structured.log`._
 
 ---
