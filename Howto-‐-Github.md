@@ -135,7 +135,7 @@ mkdir prd
 ```
 <br><br>
 
-**4.3. `cd` into the Empty Directory that You've Just Created
+**4.3. `cd` into the Empty Directory that You've Just Created**
 
 please make sure you `cd` into your intended directory.**
 
@@ -146,7 +146,7 @@ Example 2:
 ```bash
 cd prd
 ```
-<br>
+<br><br>
 
 **4.4. Cloning (Downloading the whole house for the first time)**
 
@@ -161,6 +161,8 @@ Example 3:
 ```bash
 git clone https://github.com/greenlanegreb/parishrecordsdatabase.git
 ```
+<br><br>
+
 _Once you run git clone, it creates a folder on your computer, steps inside it, and silently memorizes that this folder is permanently connected to our GitHub page. That connection is what Git calls origin._
 
 **4.5. Checking your connection with `git remote`**
@@ -173,7 +175,6 @@ Example 4:
 ```bash
 git remote -v
 ```
-
 <br><br>
 
 _This will print out the web addresses your computer is linked to, proving that when you eventually type git pull or git push origin, it knows precisely where to send or fetch the data._
@@ -183,15 +184,21 @@ _This will print out the web addresses your computer is linked to, proving that 
 
 If you just want to download PRD and use it, you don't need to read the rest of this section. However, if you want to provide us with code to fix bugs or to provide new features or extend features, you'll need to perform a few extra steps. 
 
+<br>
+
 **4.7. For Code Contributors Only - You'll Need an Access Token or an SSH Key First**
 
 When you run your `git push` command, GitHub will prompt you to log in or authenticate. This is usually done using one of two methods:
+
+<br>
 
 4.7.1. A Personal Access Token (PAT): Think of this like a temporary, secure password you generate on the GitHub website and paste into your terminal instead of your normal account password.
 
 **or**
 
 4.7.2. An SSH Key: A secure digital handshake set up between your computer and GitHub so you don't have to type a password at all.
+
+<br>
 
 **4.8. Option 1 - Personal Access Token (PAT) — Recommended for Beginners**
 
@@ -215,6 +222,8 @@ A Personal Access Token is essentially a secure, temporary password that you gen
 
 _Note: Depending on your Terminal, when you paste it, the characters might look invisible —that is normal security behavior! Just paste it and hit Enter._
 
+<br>
+
 **4.9. Option 2 - Personal Access Token (PAT) — Recommended for Beginners**
 
 If you plan on doing a lot of coding and don't want to copy-paste tokens every time you push, you can set up an SSH key. This creates a secure, permanent digital handshake between your specific computer and your GitHub account so you never have to type a password again.
@@ -226,6 +235,7 @@ Example 5:
 ```bash
 ssh-keygen -t ed25519 -f ~/.ssh/my_github_key -c "your-email@example.com"
 ```
+<br><br>
 
 _Please just hit Enter through all the prompts to accept the default settings._
 
@@ -236,8 +246,11 @@ Example 6:
 ```bash
 cat ~/.ssh/my_github_key.pub
 ```
+<br><br>
 
 4.9.3. You now need to set this up. Please run: 
+
+<br>
 
 Example 7: 
 
@@ -245,14 +258,18 @@ Example 7:
 nano ~/.ssh/config
 ```
 
-4.9.4. Please paste this inside: 
+<br><br>
 
+4.9.4. Please paste this inside: 
+<br>
 Example 8: 
 
 ```bash
 Host github.com
   IdentityFile ~/.ssh/my_github_key
 ```
+<br><br>
+
 4.9.5. Save and exit by pressing `Ctrl+O` on your keyboard, (That's O for Oscar), next please hit `Enter` on your keyboard, then press `Ctrl+X)` on your keyboard.
 
 4.9.6. Please highlight and copy the entire block of text that appears on your screen.
@@ -278,6 +295,7 @@ Example 9:
 ```bash
 git pull
 ```
+<br><br>
 
 _This tells Git: "Check online for any new updates that the team has made, and update my current directory to match."_
 
@@ -306,6 +324,7 @@ Example 10:
 ```bash
 git checkout -b fix-issue-42
 ```
+<br><br>
 
 _This keeps everything super organized, helps the team instantly connect your code back to the bug report, and lets GitHub automatically link your work to the right ticket!_
 
@@ -322,6 +341,8 @@ Example 11:
 ```bash
 git push origin fix-issue-42
 ```
+<br><br>
+
 _This takes your local branch and uploads an exact copy of it up to GitHub._
 
 What `origin` means: This is just GitHub's nickname on your computer for the main online repository.
