@@ -70,7 +70,7 @@ The second way that Pulling can be interpreted, and in this case it's more prope
 
 ### 2.9. Pushing
 
-Pushing is the opposite of pulling, in GitHub speak and it applies to people who are helping us to fix issues, people who are building new features or extending existing features. In order for the code they've written to fix or improve PRD to actually leave their computer in the first place, they have to `push` it to us. They then submit a `Pull Request`. There's more on all of this below.
+Pushing is the opposite of pulling, in GitHub speak and it applies to people who are helping us to fix [Issues](https://github.com/greenlanegreb/parishrecordsdatabase/issues), people who are building new features or extending existing features. In order for the code they've written to fix or improve PRD to actually leave their computer in the first place, they have to `push` it to us. They then submit a `Pull Request`. There's more on all of this below.
 
 ---
 
@@ -108,7 +108,7 @@ You can play around with our code too and make it into what you want - just plea
 
 You can throw suggested code at us though - when you intend to - you do this by `pushing`. We talk more about that process below.
 
-If you're totally new to this, you may just be here to report a problem with PRD or to request a new or extended feature. In that case, you'll only need to know about the `Issues` section of GitHub (you can see that at the top in a website browser whilst visiting the github.com website and clicking on the Parish Records Database Repository). We have a separate helpful guide for filing bugs and feature requests. 
+If you're totally new to this, you may just be here to report a problem with PRD or to request a new or extended feature. In that case, you'll only need to know about the `[Issues](https://github.com/greenlanegreb/parishrecordsdatabase/issues)` section of GitHub (you can see that at the top in a website browser whilst visiting the github.com website and clicking on the Parish Records Database Repository). We have a separate helpful guide for filing bugs and feature requests. 
 
 You may fancy having a go at helping fix a type of GitHub issue called a `bug` - perhaps with some help from AI and you might be inspired to learn a bit of coding as you do it. We warn you, it's not for the faint hearted. We'd super appreciate it even if people who can't yet code would simply take the time to learn how to give us `stack traces` - that's entries from an error log when things go wrong. They help us loads with fixing issues.
 
