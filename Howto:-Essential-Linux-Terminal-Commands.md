@@ -199,6 +199,53 @@ Example 18:
 head -50 error_structured.log
 ``` 
 
-_Prints out the first 50 lines, counting from the top of the file, for `error_structured.log`._
+_Prints out the first 50 lines, counting from the top of the file, for `error_structured.log`. Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual._
 
 ---
+
+## 8. `less` - Scrollable File Viewer
+
+What it does: Opens large files (like big log files) page-by-page so you don't flood your screen.
+
+Example 19: 
+
+```bash
+less error_structured.log
+``` 
+_You can use up/down arrows on your keyboard to scroll - to exit, hit the q key on your keyboard. Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual._
+
+---
+
+## 9. `nano` - File Editor
+
+What it does: Opens files for editing in an easy to use format.
+
+Example 20: 
+
+```bash
+nano index.php
+``` 
+
+_This would open the file `index.php` for editing. Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual._
+
+You can use: 
+
+`ctrl` and `O` pressed together (capital letter O for Oscar) - Write Out (save) - followed by the process at the bottom of your terminal screen.
+
+`ctrl` and `w` pressed together (small case w) - Where Is (Search in document) - followed by the process at the bottom of your terminal screen.
+
+`ctrl` and `x` press togther (small case x) - Close. Nano will ask you if you deliberately intend to lose changes.
+
+`ESC` - Escape, usually gets you out of trouble!
+
+Where you see `^` in Nano, this means press `ctrl`, on your keyboard at the same time as the corresponding letter for the function described at the bottom of Nano.
+
+You can open files in Nano at precise line numbers. This is very useful when an error tells you the line number. Logs entries often provide line numbers in the following format `index.php:19` - this would mean line 19 of index.php. You can then: 
+
+Example 21: 
+
+```bash
+nano +19 index.php
+``` 
+
+_This would open `index.php` with the cursor flashing at line 19. Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any Nano command._
