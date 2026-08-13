@@ -26,6 +26,8 @@ A broken feature on PRD/another program or in some other IT context. A bug, for 
 
 A perhaps over-simplified explanation of Open Source is code that is provided for free. It may be in parts, it may, when downloaded as part of a wider collection of code (a repository) function as a full piece of software/a full application. You should be aware, it may be brokent too or not do what you want. Open Source software, although free, does have rules and you should read the license as to what you can and can't do with the code and where you might need to credit the Copyright holder. PRD, for example, is released under the MIT license which means that you must credit the author when you use the code or reuse the code from PRD in another project. Most projects on Github will have a LICENSE.md file. The `md` part stands for `markdown` which is a computer language for displaying files like what you are reading now.
 
+---
+
 ### 2.3. Repository
 
 A place where code is stored - Github is one such place that houses repositories. A Repository is like a house for your family, except that it is a house for your code. Github is like a street with many houses (repositories) on it with some extra bells and whistles to help people to work together, for example, you'll see links on the Github website for Discussions, Projects, Wiki (where you are likely to be right now) and some other tools too in the Github website menu.
