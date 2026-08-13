@@ -26,6 +26,8 @@ A broken feature on PRD/another program or in some other IT context. A bug, for 
 
 A perhaps over-simplified explanation of Open Source is code that is provided for free. It may be in parts, it may, when downloaded as part of a wider collection of code (a repository) function as a full piece of software/a full application. You should be aware, it may be brokent too or not do what you want. Open Source software, although free, does have rules and you should read the license as to what you can and can't do with the code and where you might need to credit the Copyright holder. PRD, for example, is released under the MIT license which means that you must credit the author when you use the code or reuse the code from PRD in another project. Most projects on Github will have a LICENSE.md file. The `md` part stands for `markdown` which is a computer language for displaying files like what you are reading now.
 
+Big Businesses, perhaps surprisingly at first, also often write open source code and even upload it to Github - some really big names do this. There's a really good reason for this - by sharing it for free, the business not only benefits from publicity and gains good will from the public, they also get more eyes (and minds) to look at their code which helps to identify `bugs` (broken functionality) and security issues. In return for the code being shared for free, the business often benefits from a free fix. You could consider it a code bring-and-share picnic!
+
 ---
 
 ### 2.3. Repository
@@ -54,7 +56,7 @@ The PRD project welcomes people who can't code. We just try to put some processe
 
 ---
 
-## 4. git pull — Download and Update Changes
+## 4. `git pull` — Download and Update Changes
 
-What it does: git pull downloads the latest updates (code fixes, documentation updates, or bug patches) from the main remote repository (like GitHub) and automatically merges them into the files on your current local machine or server.
+What it does: `git pull` downloads the latest updates (code fixes, documentation updates, or bug patches) from the main remote repository (like GitHub) and automatically merges them into the files on your current local machine or server, letter by letter, file by file and cleverly makes sure the order of directories is replicated from Github, on your server.
 
