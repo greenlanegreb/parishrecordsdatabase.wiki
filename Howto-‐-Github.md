@@ -84,6 +84,7 @@ Because we protect our main production code to keep PRD stable, in the same way 
 
 When you have coded a fix or want to submit your feature/expanded feature, here is the exact process to follow:
 
+<br><br>
 
 **Step 1: Make sure you are on your own branch**
 
@@ -97,8 +98,7 @@ git checkout -b fix-issue-42
 
 _This keeps everything super organized, helps the team instantly connect your code back to the bug report, and lets GitHub automatically link your work to the right ticket!_
 
-
-
+<br>
 **Step 2: Push your branch to GitHub**
 
 Once you have saved and committed your changes locally, you push your specific branch up to GitHub using this command:
@@ -112,7 +112,7 @@ _This takes your local branch and uploads an exact copy of it up to GitHub._
 
 What `origin` means: This is just GitHub's nickname on your computer for the main online repository.
 
-
+<br>
 **Step 3 - Open your Pull Request (Do a PR Request)**
 
 The language gets a little bit confusing here because you might be asking: "Wait, but isn't pulling for me downloading, not saving/uploading?" - `Pull` - in this step - is called `Pull`, from the point of view of the Admin because you are effectively asking the Admin to pull your branch into the `main` branch (the existing code). If you don't do Step 3, the PRD community will never be aware of your fix. It just sits there in limbo annoying you with a friendly message at github.com that you might like to actually do this Step 3, forevermore.
