@@ -9,23 +9,23 @@ As with all of PRD's Howto articles and other documentation, if you consider tha
 ---
 
 ## 1. Before You Report
-* **Check existing issues:** Take a quick look at the [GitHub Issues tab](https://github.com/greenlanegreb/parishrecordsdatabase/issues) to see if someone else has already reported the same problem.
-* **Note your environment:** Make sure you know what URL, browser, or user role you were using when the issue happened.
+* **Please check existing issues:** Please take a quick look at the [GitHub Issues tab](https://github.com/greenlanegreb/parishrecordsdatabase/issues) to see if someone else has already reported the same problem.
+* **Please note your environment:** Please make sure you know what URL, browser, or user role you were using when the issue happened.
 
 ---
 
 ## 2. How to Open a Bug Report
-1. Go to the repository's **Issues** tab.
-2. Click the green **New issue** button.
-3. Select the **Bug Report** template. (This will automatically load our structured form and apply the correct labels).
+1. Please go to the repository's **Issues** tab.
+2. Please click the green **New issue** button.
+3. Please select the **Bug Report** template. (This will automatically load our structured form and apply the correct labels).
 
 ---
 
 ## 3. Filling Out the Template
 When filling out the bug report, please include as much detail as possible:
 
-- **Title:** Keep it short and clear (e.g., `[BUG]: Search bar returns 500 error on blank input`).
-- **Who is doing what?** Use the checklist at the top (and please update it by placing/removing the X in the relevant box) to indicate the stage and action i.e. who is tackling the fix and who is testing it:
+- **Title:** Please keep it short and clear (e.g., `[BUG]: Search bar returns 500 error on blank input`).
+- **Who is doing what?** Please use the checklist at the top (and please update it by placing/removing the X in the relevant box) to indicate the stage and action i.e. who is tackling the fix and who is testing it:
 
 
    [x] **Fix/Code:** _(action allocated to)_ [@greenlanegreb]
