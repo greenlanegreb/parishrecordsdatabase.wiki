@@ -261,7 +261,9 @@ nano ~/.ssh/config
 <br><br>
 
 4.9.4. Please paste this inside: 
+
 <br>
+
 Example 8: 
 
 ```bash
