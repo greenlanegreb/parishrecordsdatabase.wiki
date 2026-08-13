@@ -22,7 +22,7 @@ Github Branches can be created on the fly and allow for experimentation with cod
 
 ---
 
-### 2.2. branch-and-review workflow
+### 2.2. Branch-and-Review Workflow
 
 branch-and-review workflows are enforced by code `repository` Admins when the Admin wants to facilitate the wider community providing suggested code fixes or improvements without blindly merging (mixing) the code that works with code that might not. When a person contributes a fix or improvement through the code they edit or write, that code must be committed to a new branch, often matching the `Issue` number. Github then links together the proposed fix at the time that it is accepted as the result of a `Pull Request` (a PR).
 
@@ -34,7 +34,7 @@ A broken feature on PRD/another program or in some other IT context. A bug, for 
 
 ---
 
-### 2.4. main branch
+### 2.4. Main Branch
 
 The `main` branch of a Github project is usually the stable version of a project. PRD use the `main` branch on Github for the newest stable version of PRD.
 
@@ -46,7 +46,7 @@ Markdown is a computer language that assists with the writing of documents such 
 
 ---
 
-### 2.6. merge
+### 2.6. Merge
 
 A `merge` or `merging` is a term used to describe when two branches of a code repository are bought together. You can think of this as mixing or blending them in some sensible fashion to be decided by the admin and often, as in the case of PRD, the wider community of Contributors are welcome to a say in that.
 
@@ -60,7 +60,7 @@ Big Businesses, perhaps surprisingly at first, also often write open source code
 
 ---
 
-### 2.8. pulling
+### 2.8. Pulling
 
 Pulling can mean two different things when we talk about Github. The first is when we download a copy of the code from Github to use it - in this context, it's pretty much the same as "downloading the code from the Github code repository and saving it on your server". You might be looking to use the code as an end user, to play with it and make something new, or to help us fix and improve PRD. Please remember PRD is subject to the MIT license which requires the Founder to be credited - whenever you use code from PRD - but - on this basis, it's free to use although donations are welcome but not forced. AI assistance costs a fortune!
 
@@ -68,7 +68,7 @@ The second way that Pulling can be interpreted, and in this case it's more prope
 
 ---
 
-### 2.9. pushing
+### 2.9. Pushing
 
 Pushing is the opposite of pulling, in Github speak and it applies to people who are helping us to fix issues, people who are building new features or extending existing features. In order for the code they've written to fix or improve PRD to actually leave their computer in the first place, they have to `push` it to us. They then submit a `Pull Request`. There's more on all of this below.
 
