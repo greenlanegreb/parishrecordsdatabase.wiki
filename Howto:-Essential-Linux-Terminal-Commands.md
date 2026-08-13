@@ -95,7 +95,7 @@ _This would list out *non-hidden* files in the directory where you are currently
 
 You could also do: 
 
-Example 9:
+Example 10:
 
 ```bash
 ls ../
@@ -105,7 +105,7 @@ _This would list out *non-hidden* files in the directory one above where you are
 
 You could also do:
 
-Example 10:
+Example 11:
 
 ```bash
 ls /home/khammondssh2/web/prd/
@@ -114,7 +114,7 @@ _This would list out *non-hidden* files in the exact directory you want to list 
 
 if you **want to list out hidden files too**, for example including the file`.gitignore`, you can do:
 
-Example 11:
+Example 12:
 
 ```bash
 ls -al
@@ -127,7 +127,7 @@ _This would list out **hidden and non-hidden** files. You can use `ls -al` in an
 
 What it does: Hunts for a specific keyword or error code inside files.
 
-Example 12:
+Example 13:
 
 ```bash
 grep "database" error_structured.log
@@ -137,7 +137,7 @@ _This grep command would find every line containing the word "database" (in smal
 
 To Deal with case sensitivity, we can use the `-i` flag and this turns off case matching and would therefore find "Database" and "database" within the file...
 
-Example 13:
+Example 14:
 
 ```bash
 grep -i "database" error_structured.log
@@ -145,7 +145,7 @@ grep -i "database" error_structured.log
 
 As always, we can run a command from a different directory within the Linux Terminal. Here's some further examples: 
 
-Example 14:
+Example 15:
 
 ```bash
 grep -i "database" ../../logs/error_structured.log
@@ -155,7 +155,7 @@ _This would find lines with the word "database" or "Database" within the `error_
 
 **or** 
 
-Example 15:
+Example 16:
 
 ```bash
 grep -i "database" /home/khammondssh2/web/prd/logs/error_structured.log
@@ -169,7 +169,7 @@ What if I want Context?
 
 If you want to print lines before and after the target search term, you can do the following: 
 
-Example 16:
+Example 17:
 
 ```bash
 grep -Ci 10 "database" /home/khammondssh2/web/prd/logs/error_structured.log
@@ -183,7 +183,7 @@ _This would allow you to grep for "Database" or "database" and print 10 lines be
 
 This is particularly useful for log files as you can specify how many lines you want to print out. Log files typically add on their latest entry to the end of the same log file - unless they rotate, zip up the old one and create a new one to save space.
 
-Example 17:
+Example 18:
 
 ```bash
 tail -50 error_structured.log
@@ -193,7 +193,7 @@ _Prints out the last 50 lines, counting from the bottom of the file, for `error_
 
 To do the same, counting from the top and printing out a number of lines at the top (rather than the bottom of the file), you can do:
 
-Example 18:
+Example 19:
 
 ```bash
 head -50 error_structured.log
@@ -207,7 +207,7 @@ _Prints out the first 50 lines, counting from the top of the file, for `error_st
 
 What it does: Opens large files (like big log files) page-by-page so you don't flood your screen.
 
-Example 19: 
+Example 20: 
 
 ```bash
 less error_structured.log
@@ -220,7 +220,7 @@ _You can use up/down arrows on your keyboard to scroll - to exit, hit the q key 
 
 What it does: Opens files for editing in an easy to use format.
 
-Example 20: 
+Example 21: 
 
 ```bash
 nano index.php
@@ -242,10 +242,72 @@ Where you see `^` in Nano, this means press `ctrl`, on your keyboard at the same
 
 You can open files in Nano at precise line numbers. This is very useful when an error tells you the line number. Logs entries often provide line numbers in the following format `index.php:19` - this would mean line 19 of index.php. You can then: 
 
-Example 21: 
+Example 22: 
 
 ```bash
 nano +19 index.php
 ``` 
 
 _This would open `index.php` with the cursor flashing at line 19. Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any Nano command._
+
+---
+
+## 8. `sed` - Stream Editor - (Quick Viewing & Filtering)
+
+While grep is great for finding specific words, sed is a powerful tool for editing or filtering text streams on the fly. For tracking bugs, one of its most useful tricks is printing a specific range of line numbers from a file (like isolating a stack trace or an error block).
+
+Example: Print a Specific Line Range
+If an error log points you to lines 50 through 75 in a file, you can use sed to view only those lines without opening the whole file:
+
+Example 23:
+
+```bash
+sed -n '50,75p' logs/error_structured.log
+``` 
+
+What the flags mean:
+
+`-n:` tells `sed` to stay quiet by default (don't print the whole file).
+
+'50,75p': Tells it to print only lines 50 through 75.
+
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
+
+---
+
+## 9. `mkdir` - Make Directory
+
+If you need to make a new directory, you can use `mkdir`. 
+
+Example 24:
+
+```bash
+mkdir mynewdirectoryname
+``` 
+
+This would create a new directory called `mynewdirectoryname` wherever you run the command. if you wanted to create a number of new directories at the same time, inside each other, for example `mynewdirectoryname/directoryinside` you can do: 
+
+Example 25:
+
+```bash
+mkdir -p mynewdirectoryname/directoryinside
+``` 
+the -p flag stands for `path`. 
+
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
+
+---
+
+## 10. `touch` - Create a Blank File
+
+Sometimes you may need to create an empty file. To do this, we can create it simply by doing: 
+
+Example 26: 
+
+`touch myfile.php`
+
+_This would create an empty file called myfile.php._
+
+Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
+
+---
