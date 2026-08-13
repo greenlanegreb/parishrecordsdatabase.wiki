@@ -34,7 +34,7 @@ A place where code is stored - Github is one such place that houses repositories
 
 ---
 
-### 2.3. Wiki
+### 2.4. Wiki
 
 A Knowledgebase/Help/Guides Section.
 
@@ -42,13 +42,15 @@ A Knowledgebase/Help/Guides Section.
 
 ## 3. Where am I and What is this Github thingymajingy?
 
-Presuming you're reading this in a website browser (and not from your terminal) you are sitting at github.com. At the time that I am writing this, aside from it being very easy to accidentally and repeatedly type "huthub.com" (wouldn't that be amusing), it is a brilliant, if not necessarily complicated way of backing up code and for people interesting in programming to work on projects together in a structured format - with some house rules. Github helps, under the bonnet, with making sure the "house rules" are followed. It also keeps track, when used properly, of different versions and allows for the creation of different versions of a piece of software/an app. Github calls these different versions `branches`. The `main` branch is usually the most stable. Not all projects use branches and branches may come and go but `main` should always exist - unless nobody works on the project anymore and then the code may be obsolete and archived.
+Presuming you're reading this in a website browser (and not from your terminal) you are sitting at `github.com`. At the time that I am writing this, aside from it being very easy to accidentally and repeatedly type "hithub.com" (wouldn't that be amusing), it is a brilliant, if not necessarily complicated way of backing up code and for people interested in programming to work on projects together in a structured format - with some house rules. 
+
+Github helps, under the bonnet, with making sure the "house rules" are followed. It also keeps track, when used properly, of different versions of a `repository` and allows for the creation of different versions of a piece of software/an app. Github calls these different versions `branches`. The `main` branch is usually the most stable. Not all projects use branches and branches may come and go but `main` should always exist - unless nobody works on the `repository` anymore and then the code may be obsolete and archived.
 
 If you're totally new to this, you may just be here to report a problem with PRD or to request a new or extended feature. In that case, you'll only need to know about the `Issues` section of Github (you can see that at the top in a website browser whilst visiting the github.com website). We have a separate helpful guide for filing bugs and feature requests. 
 
 You may fancy having a go at helping fix a type of Github issue called a `bug` - perhaps with some help from AI and you might be inspired to learn a bit of coding as you do it. We warn you, it's not for the faint hearted. We'd super appreciate it even if people who can't yet code would simply take the time to learn how to give us `stack traces` - that's entries from an error log when things go wrong. They help us loads with fixing issues.
 
-The PRD project welcomes people who can't code. We just try to put some processes in place to bridge the gap. You can find out about those processed both here and through the wider PRD wiki that we prefer to call our Knowledgebase.
+The PRD project welcomes people who can't code. We just try to put some processes in place to bridge the gap. You can find out about those processes both here in this article and through the wider PRD wiki that we prefer to call our Knowledgebase.
 
 ---
 
