@@ -84,6 +84,7 @@ Because we protect our main production code to keep PRD stable, in the same way 
 
 When you have coded a fix or want to submit your feature/expanded feature, here is the exact process to follow:
 
+
 **Step 1: Make sure you are on your own branch**
 
 Before you push anything, you want to make sure you aren't accidentally trying to push to main. You should be working on your own dedicated branch. Your own dedicated branch should match the ID of the bug or feature request/extension. For example, since all bugs and feature requests are considered to be `issues` by Github, each `issue` gets it's own ID. If there is no issue or feature request and matching ID, please create one first by raising a new issue and selecting the appropriate type of issue. To make sure you are on your own branch, you can do, in the case of issue 42: 
@@ -95,6 +96,7 @@ git checkout -b fix-issue-42
 ```
 
 _This keeps everything super organized, helps the team instantly connect your code back to the bug report, and lets GitHub automatically link your work to the right ticket!_
+
 
 
 **Step 2: Push your branch to GitHub**
@@ -109,6 +111,7 @@ git push origin fix-issue-42
 _This takes your local branch and uploads an exact copy of it up to GitHub._
 
 What `origin` means: This is just GitHub's nickname on your computer for the main online repository.
+
 
 **Step 3 - Open your Pull Request (Do a PR Request)**
 
