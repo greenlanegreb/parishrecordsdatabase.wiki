@@ -1,10 +1,10 @@
-#Welcome to the Github Howto!
+# Welcome to the Github Howto!
 
 ## 1. Introduction
 
-This guide is for people who are new to Github and it is designed to assist you with some of the most basic commands that you are likely to regularly need and is written for Linux Terminal Users. If you are also new to Linux Terminal, please review our Linux Howto before reading this.
+This guide is for people who are new to Github and it is designed to assist you with some of the most basic commands that you are likely to regularly need and is written for Linux Terminal Users. If you are also new to Linux Terminal or you would like a refresher, please review our [Linux Howto](https://github.com/greenlanegreb/parishrecordsdatabase/wiki/Howto:-Essential-Linux-Terminal-Commands) before reading this.
 
-We have attempted to order the commands listed in the order that you are most likely to need them. The intention of this guide is not to be patronising. If you are used to/experienced in Github anf Linux Terminal, this guide is likely to be of little use to you. We have included this guide on the basis that, since we aim to make PRD accessible to people who don't know how to code, it's important to also accommodate their feedback as far as possible in the development of PRD.
+We have attempted to order the commands listed in the order that you are most likely to need them. The intention of this guide is not to be patronising. If you are used to/experienced in Github, this guide is likely to be of little use to you. We have included this guide on the basis that, since we aim to make PRD accessible to people who don't know how to code, it's important to also accommodate their feedback as far as possible in the development of PRD and also because we intend to actively refer people here both from a future website and from PRD installs.
 
 Where you see a # within an example code block, it means that it's a comment designed to help you in your understanding. It's not part of the command and you're not supposed to put it in terminal! It shouldn't cause any harm though. Anything part of comments is coloured in a lighter grey/gray colour.
 
@@ -12,5 +12,45 @@ Thanks to the wonderful Github implementation of the Markdown language (that thi
 
 As with all of PRD's Howto articles and other documentation, if you feel that something is confusing or missing, please raise an issue in the correct category (just like you can do with bugs and feature requests and we'll do our best to come up with a resolution.
 
+---
 
+## 2. Glossary
+
+### 2.1. Bug
+
+A broken feature on PRD/another program or in some other IT context. A bug, for Github's purpose, is a type of `issue`.
+
+---
+
+### 2.2. Open Source
+
+A perhaps over-simplified explanation of Open Source is code that is provided for free. It may be in parts, it may, when downloaded as part of a wider collection of code (a repository) function as a full piece of software/a full application. You should be aware, it may be brokent too or not do what you want. Open Source software, although free, does have rules and you should read the license as to what you can and can't do with the code and where you might need to credit the Copyright holder. PRD, for example, is released under the MIT license which means that you must credit the author when you use the code or reuse the code from PRD in another project. Most projects on Github will have a LICENSE.md file. The `md` part stands for `markdown` which is a computer language for displaying files like what you are reading now.
+
+### 2.3. Repository
+
+A place where code is stored - Github is one such place that houses repositories. A Repository is like a house for your family, except that it is a house for your code. Github is like a street with many houses (repositories) on it with some extra bells and whistles to help people to work together, for example, you'll see links on the Github website for Discussions, Projects, Wiki (where you are likely to be right now) and some other tools too in the Github website menu.
+
+---
+
+### 2.3. Wiki
+
+A Knowledgebase/Help/Guides Section.
+
+---
+
+## 3. Where am I and What is this Github thingymajingy?
+
+Presuming you're reading this in a website browser (and not from your terminal) you are sitting at github.com. At the time that I am writing this, aside from it being very easy to accidentally and repeatedly type "huthub.com" (wouldn't that be amusing), it is a brilliant, if not necessarily complicated way of backing up code and for people interesting in programming to work on projects together in a structured format - with some house rules. Github helps, under the bonnet, with making sure the "house rules" are followed. It also keeps track, when used properly, of different versions and allows for the creation of different versions of a piece of software/an app. Github calls these different versions `branches`. The `main` branch is usually the most stable. Not all projects use branches and branches may come and go but `main` should always exist - unless nobody works on the project anymore and then the code may be obsolete and archived.
+
+If you're totally new to this, you may just be here to report a problem with PRD or to request a new or extended feature. In that case, you'll only need to know about the `Issues` section of Github (you can see that at the top in a website browser whilst visiting the github.com website). We have a separate helpful guide for filing bugs and feature requests. 
+
+You may fancy having a go at helping fix a type of Github issue called a `bug` - perhaps with some help from AI and you might be inspired to learn a bit of coding as you do it. We warn you, it's not for the faint hearted. We'd super appreciate it even if people who can't yet code would simply take the time to learn how to give us `stack traces` - that's entries from an error log when things go wrong. They help us loads with fixing issues.
+
+The PRD project welcomes people who can't code. We just try to put some processes in place to bridge the gap. You can find out about those processed both here and through the wider PRD wiki that we prefer to call our Knowledgebase.
+
+---
+
+## 4. git pull — Download and Update Changes
+
+What it does: git pull downloads the latest updates (code fixes, documentation updates, or bug patches) from the main remote repository (like GitHub) and automatically merges them into the files on your current local machine or server.
 
