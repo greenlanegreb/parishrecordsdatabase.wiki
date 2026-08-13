@@ -317,7 +317,7 @@ _This section applies to how PRD handles code from people who like to help by up
 
 6.2. When you have coded a fix or want to submit your feature/expanded feature, here is the exact process to follow:
 
-<br><br>
+<br>
 
 **Step 1: Make sure you are on your own branch**
 
