@@ -226,7 +226,7 @@ _Note: Depending on your Terminal, when you paste it, the characters might look 
 
 <br>
 
-**4.9. Option 2 - Personal Access Token (PAT) — Recommended for Beginners**
+**4.9. Option 2 - SSH Keys — The "Set It and Forget It" Way**
 
 If you plan on doing a lot of coding and don't want to copy-paste tokens every time you push, you can set up an SSH key. This creates a secure, permanent digital handshake between your specific computer and your GitHub account so you never have to type a password again.
 
