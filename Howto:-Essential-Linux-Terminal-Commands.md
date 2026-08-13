@@ -427,3 +427,5 @@ rm -f myfile.php
 Of course, you can also work with paths in a relative or an absolute format or use any number of `../` as usual across any command.
 
 ---
+
+## 14. `git` - Move or Rename Files & Directories
