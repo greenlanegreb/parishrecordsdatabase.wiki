@@ -252,7 +252,7 @@ _This would open `index.php` with the cursor flashing at line 19. Of course, you
 
 ---
 
-## 9. `sed` - Stream Editor - (Quick Viewing & Filtering)
+## 10. `sed` - Stream Editor - (Quick Viewing & Filtering)
 
 While grep is great for finding specific words, sed is a powerful tool for editing or filtering text streams on the fly. For tracking bugs, one of its most useful tricks is printing a specific range of line numbers from a file (like isolating a stack trace or an error block).
 
@@ -275,7 +275,7 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 ---
 
-## 10. `mkdir` - Make Directory
+## 11. `mkdir` - Make Directory
 
 If you need to make a new directory, you can use `mkdir`. 
 
@@ -298,7 +298,7 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 ---
 
-## 11. `touch` - Create a Blank File
+## 12. `touch` - Create a Blank File
 
 Sometimes you may need to create an empty file. To do this, we can create it simply by doing: 
 
