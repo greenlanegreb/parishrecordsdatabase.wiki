@@ -179,7 +179,7 @@ _This would allow you to grep for "Database" or "database" and print 10 lines be
 
 **What if I want the Line Number where my search word(s) appear?** 
 
-We can use grep -n for this. For example: 
+We can use 'grep -n' for this. For example: 
 
 Example 18:
 
@@ -189,9 +189,9 @@ grep -n "database" /home/khammondssh2/web/prd/logs/error_structured.log
 
 **What if I want to search without knowing the name of the file?**
 
-If you want to search for instances of a particular word or phrase, without knowing the actual file name(s) where it occurs, we can use grep -r
+If you want to search for instances of a particular word or phrase, without knowing the actual file name(s) where it occurs, we can use `grep -r`
 
-grep -r will search not only files below where you run the command from but it will search files in nested directories. 
+`grep -r` will search not only files below where you run the command from but it will search files in nested directories. 
 
 For example: 
 
@@ -204,23 +204,63 @@ Example 19a
 || database
 |||database_connection.php
 ``` 
-and we ran (from our prd root) (presuming that the phrase "database" was in the file database_connection.php)
+and we ran (from our prd root) (presuming that the phrase `"database"` was in the file `database_connection.php`)
 
 Example 19b
 
 ```bash
-grep -r "database"
+grep -r "database" .
 ```
-It would return the line and the file database_connection.php without us having provided the file name.
- 
----
+It would return the line and the file database_connection.php without us having provided the file name. The ` . ` (dot) on the end is best practice (it means "start at the current directory") but most Linux systems will allow you to omit it and default to the same without the dot. As always, **spacing and whether upper or lower case is important.**
 
+**What if I want to use a Combination of All of the Above? 
+
+I hear you ask:
+
+_For example, what if I want to search recursively `-r`, ignore case `-i`, show line numbers `-n`, and include 3 lines of context `-C 3` starting from my current directory? `.`?_
+
+The real power of grep comes when you start mixing and matching options. You don't have to use flags individually; you can combine them into a single command. This is described as `chaining` or `stacking`.
+
+Example 20
+
+```bash
+grep -rinC 3 "database" .
+```
+
+This:
+
+ 1 - Greps (filters) for the phrase `"database"`
+ 2 - Searches case insensitive (that's the `i` (for insensitive) there)
+ 3 - Returns the line number (that's the `n` (for number) there)
+ 4.- Returns 3 lines of context (that's the `C` there - you can do whatever number).
+
+We put flags with parameters such as the `C` (for context) requiring a specification of how many lines (3) at the end. If there are no addition parameters, we can technically chain the letters in any order.
+
+But then, I hear you ask: 
+
+_I've got two flags and they both require parameters"_
+
+That's OK. The best way of addressing that is to think of it this way: 
+
+_"Flags and their buddies (parameters) have to stay together._
+
+We haven't covered `grep -A` and `grep -B` but we'll use them in this example (they mean Before and After and they need to be capital letters too by the way and they are an alternative to `grep -C`!) In this example, we want less above and more below by _x_ number of lines.
+
+Example 21
+
+```bash
+grep -B 2 -A 4 "database" error_structured.log
+```
+
+_This would print out 2 lines before the line where our `"database"` search term appears and 4 lines below. Both `-B` and `-A` require a number of lines that you want to be specified (the parameters)._ 
+
+---
 
 ## 7. `tail` and `head` - Print the end or the beginning of a file to your screen
 
 This is particularly useful for log files as you can specify how many lines you want to print out. Log files typically add on their latest entry to the end of the same log file - unless they rotate, zip up the old one and create a new one to save space.
 
-Example 20:
+Example 22:
 
 ```bash
 tail -50 error_structured.log
@@ -230,7 +270,7 @@ _Prints out the last 50 lines, counting from the bottom of the file, for `error_
 
 To do the same, counting from the top and printing out a number of lines at the top (rather than the bottom of the file), you can do:
 
-Example 21:
+Example 23:
 
 ```bash
 head -50 error_structured.log
@@ -244,7 +284,7 @@ _Prints out the first 50 lines, counting from the top of the file, for `error_st
 
 What it does: Opens large files (like big log files) page-by-page so you don't flood your screen.
 
-Example 22: 
+Example 24: 
 
 ```bash
 less error_structured.log
@@ -257,7 +297,7 @@ _You can use up/down arrows on your keyboard to scroll - to exit, hit the q key 
 
 What it does: Opens files for editing in an easy to use format.
 
-Example 23: 
+Example 25: 
 
 ```bash
 nano index.php
@@ -279,7 +319,7 @@ Where you see `^` in Nano, this means press `ctrl`, on your keyboard at the same
 
 You can open files in Nano at precise line numbers. This is very useful when an error tells you the line number. Logs entries often provide line numbers in the following format `index.php:19` - this would mean line 19 of index.php. You can then: 
 
-Example 24: 
+Example 26: 
 
 ```bash
 nano +19 index.php
@@ -296,7 +336,7 @@ While grep is great for finding specific words, sed is a powerful tool for editi
 Example: Print a Specific Line Range
 If an error log points you to lines 50 through 75 in a file, you can use sed to view only those lines without opening the whole file:
 
-Example 25:
+Example 27:
 
 ```bash
 sed -n '50,75p' logs/error_structured.log
@@ -316,7 +356,7 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 If you need to make a new directory, you can use `mkdir`. 
 
-Example 26:
+Example 28:
 
 ```bash
 mkdir mynewdirectoryname
@@ -324,7 +364,7 @@ mkdir mynewdirectoryname
 
 This would create a new directory called `mynewdirectoryname` wherever you run the command. if you wanted to create a number of new directories at the same time, inside each other, for example `mynewdirectoryname/directoryinside` you can do: 
 
-Example 27:
+Example 29:
 
 ```bash
 mkdir -p mynewdirectoryname/directoryinside
@@ -339,7 +379,7 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 Sometimes you may need to create an empty file. To do this, we can create it simply by doing: 
 
-Example 28: 
+Example 30: 
 
 ```bash
 touch myfile.php
@@ -355,7 +395,7 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 Sometimes you may need to Copy a file or a directory. This can be useful if your not sure about an edit and you want to be able to create a backup and revert your changes later. You can use it for a file like this: 
 
-Example 29: 
+Example 31: 
 
 ```bash
 cp myfile.php myfile.php.bk
@@ -367,7 +407,7 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 To `cp` (copy) a directory you can do: 
 
-Example 30: 
+Example 32: 
 
 ```bash
 cp -r mydirectory mydirectory.bk
@@ -379,7 +419,7 @@ If you would like to cp a file or a directory and you would like the copy to liv
 
 For example:
 
-Example 31: 
+Example 33: 
 
 ```bash
 cp -r myfile newdirectory/myfile.bk
@@ -387,7 +427,7 @@ cp -r myfile newdirectory/myfile.bk
 
 or
 
-Example 32: 
+Example 34: 
 
 ```bash
 cp -r mydirectory newdirectory
@@ -402,14 +442,14 @@ Of course, you can also work with paths in a relative or an absolute format or u
 
 If you want to move a file you can do 
 
-Example 33: 
+Example 35: 
 
 ```bash
 mv old_filename.log new_filename.log
 ```
 _This takes old_filename.log and renames it instantly to new_filename.log right where it lives._ You can combine this with a specific new path in order to have the file live in a new place._
 
-Example 34: 
+Example 36: 
 
 ```bash
 mv old_filename.log newdirectory/new_filename.log
@@ -427,7 +467,7 @@ If you want to rename a directory, it works in exactly the same way. We never us
 
 Sometimes you may need to delete a file. Please always be very cautious when doing so as you may not be able to recover the file later. You can do: 
 
-Example 35: 
+Example 37: 
 
 ```bash
 rm myfile.php
@@ -437,7 +477,7 @@ _This will irreversibly delete myfile.php and you won't be able to get the file 
 
 If you want to `rm` (delete) a directory, you can do: 
 
-Example 36:
+Example 38:
 
 ```bash
 rm -r mydirectory
@@ -446,7 +486,7 @@ _This will irreversibly delete mydirectory and everything inside it including ot
 
 Sometimes, files and directories have to be force-deleted. We would recommend that if you not experienced you take advice from somebody with more experience before ever contemplating running this command. We have provided it for completeness, however. You would do: 
 
-Example 37:
+Example 39:
 
 ```bash
 rm -rf mydirectory
@@ -456,7 +496,7 @@ _This will irreversibly delete mydirectory and everything inside it including ot
 
 or 
 
-Example 38:
+Example 40:
 
 ```bash
 rm -f myfile.php
