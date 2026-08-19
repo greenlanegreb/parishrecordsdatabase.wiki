@@ -40,11 +40,11 @@ When filling out the bug report, please include as much detail as possible:
 
 ## 4. Allocating Labels
 
-- **Area Labels** Please use the correct label for the **`area`** i.e. `area: controllers`, `area: database`, `area: permissions-403`, `area: ux-bootstrap-css` and/or`area: views` and leave the automatically allocated tag in place at all times. More than one tag can be attributed in the `area` Category.
+- **Area Labels** Please use the correct label for the **`area`** i.e. `area: controllers`, `area: database`, `area: permissions-403`, `area: ux-bootstrap-css`, `area: fastroute` and/or`area: views` and leave the automatically allocated tag in place at all times. More than one tag can be attributed in the `area` Category.
 
 - **Priority Labels** Please use the correct label for the **`priority`** i.e. `priority: high`, `priority: medium` or `priority: low` and leave the automatically allocated tag in place at all times. Only one tag in the `priority` category should be attributed.
 
-- **Test Status Labels** Please use the correct label for the **`test status`** i.e. `test-status: on-test`, `test-status: passed` or `test-status: failed`. One one tag in the `test status` category should be attributed.
+- **Test Status Labels** Please use the correct label for the **`test status`** i.e. `test-status: on-test`, `test-status: passed` or `test-status: failed`. Precisely one tag in the `test status` category should be attributed.
 
 _You can remember this stage by using the mnemonic `**APT**`!_
 
