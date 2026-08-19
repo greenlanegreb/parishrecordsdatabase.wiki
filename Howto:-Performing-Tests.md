@@ -45,7 +45,7 @@ Once you have finished testing an issue, please update the checklist at the top 
 
 3. **If your test[s] pass[es]:** Please check the `Test Passed` box by putting in an X into the []. Please **also** add the black `test-status: passed` Label and Remove the black `test-status: on-test` Label.
 
-4. **If your test[s] fail[s]:** Please check the `Test Failed` box, please leave a comment detailing what went wrong and/or (or attach a screenshot). Please **also** add the black `test-status: test-failed` Label and remove the black `test-status: on-test` Label.
+4. **If your test[s] fail[s]:** Please check the `Test Failed` box, please leave a comment detailing what went wrong and/or (or attach a screenshot). Please **also** add the black `test-status: failed` Label and remove the black `test-status: on-test` Label.
 
 5. If you get an(y) error/s please include any relevant log entry from `/logs/error_structured.log` and, if there is any additional information available from the
 
