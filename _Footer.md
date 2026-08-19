@@ -1,0 +1,1 @@
+pRD (V1.18) is open-source under the MIT License. © 2026 greenlanegreb. All rights reserved.
