@@ -1,4 +1,4 @@
-# Welcome to pRD.
+# Welcome to pRD
 
 You have landed in the pRD Wiki!
 
