@@ -13,7 +13,7 @@ In this Wiki you can find handy How-To guides covering:
 
 ---
 
-You Can replace the Github long link (github.com/greenlanegreb/parishrecordsdatabase..) with `https://getprd.org.uk..` if you are sharing any of our GitHub pages including from this Wiki.
+You Can substitute the GitHub long URL link `github.com/greenlanegreb/parishrecordsdatabase..` with `https://getprd.org.uk..` if you are sharing any of our GitHub pages including from this Wiki and still use the remainder of the URL link.
 
 ---
 
