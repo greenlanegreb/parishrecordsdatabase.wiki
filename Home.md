@@ -5,7 +5,9 @@ We'll be updating this wiki over time. For now, you can find handy How-To guides
 * 🐛 **Bug Reporting**
 * 🛠️ **Feature Extension Requests**
 * ✨ **New Feature Requests**
-* 🖥️ **Linux Terminal Commands** *(including our handy reference guide!)*
+* 🖥️ **Linux Terminal Commands**
+* 🧪 **Performing Tests**
+* 🐙 **GitHub Itself**
 
 If you're after the latest copy of pRD, we strongly recommend you **[clone or download it directly from our GitHub Repository](https://github.com/greenlanegreb/parishrecordsdatabase)** to ensure you have the most up-to-date code and fixes.
 
