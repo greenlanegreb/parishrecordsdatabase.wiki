@@ -47,7 +47,7 @@ The following is a list of Permissions, what they do (in standard English) and s
 | Access Data Entry | Grants Access For Role Members to Use The Data Entry Module  | None | None | access_data_entry |
 | Access Profile | Grants Access For Role Members to View and Set User Settings In Their Profile | None | None | access_profile |
 | Export Data | Grants Access For Role Members to Export Data on the Search Table  | None | View Table X | export_data|
-| Manage Audit Logs | Grants Access For a Role to The Audit Log Tab Within Settings  | None | TBC | manage_audit_logs |
+| Manage Audit Logs | Grants Access For a Role to The Audit Log Tab Within Settings  | None | None | manage_audit_logs |
 | Manage Columns | Grants Access for a Role to Manage Dynamic Columns Within Admin -> Manage Tables | None | Manage Tables Permission | manage_columns |
 | Manage Notices | Grants Access for a Role to Manage Notices Within Admin -> Settings -> Site Notices Tab | None | None | manage_notices |
 | Manage Settings | Grants Access for a Role to Manage and View Settings in Admin -> Settings | Every Tab in Settings | None | manage_settings |
