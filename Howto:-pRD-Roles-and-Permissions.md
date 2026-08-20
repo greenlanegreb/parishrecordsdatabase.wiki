@@ -115,7 +115,7 @@ A User - perhaps not the best wording - should be read as "Data Entry User".
 
 # 5. List of Permissions and What They Do (In Order of Accordians)
 
-The following is a list of Permissions, what they do (in standard English) and sets out how permissions are required by each other. 
+The following is a list of Permissions, what they do (in standard English) and sets out how permissions are required by each other. This sometimes trips people up. "This Permission is Required By" means that another permission can't work without it. "This Permission Requires" looks at it the other way around and says "This permission cannot work without some other permission". 
 
 ## **Core System & Settings**
 
