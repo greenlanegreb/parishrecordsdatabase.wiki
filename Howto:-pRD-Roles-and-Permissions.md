@@ -87,4 +87,4 @@ The following is a list of Permissions, what they do (in standard English) and s
 | Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
 | --- | --- | --- | --- | --- |
 | Moderate Table 1 | There will be a setting for each of the tables you have created, not just Table 1. | Moderate Suggestions, Module: Moderation Workflow To Be Turned On | View Table 1, Moderate Suggestions, Module: Moderation Workflow to be turned on | 
-| View Table 1 | There will be a setting for each of the tables that you have created, not just Table 1. | TBC | TBC | TBC |
+| View Table 1 | There will be a setting for each of the tables that you have created, not just Table 1. | Export Data | View Guest and/or Access Data Entry | TBC |
