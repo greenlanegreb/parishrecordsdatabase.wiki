@@ -2,9 +2,78 @@
 
 This How-to was last updated on 20 August 2026 at 11:55BST. 
 
-This How-to is written as a planned aid to Developers and Users alike in how Permissions Work within PRD. 
+This How-to is written as a planned aid to Developers and New Users alike in how Permissions Work within PRD. 
+
+We apologise in advance if it comes across a touch patronising but we write this with the assumption that a pRD user is starting from the ground up and has no web development experience - we all started somewhere :)
+
+<br>
 
 # 2. Glossary of Terms Used
+
+
+## 2.1 - Accordian 
+
+An expandable/collapsable area. You'll see lots of them across pRD. They are designed to tuck settings away, until you need them and avoid your workspace becoming too cluttered.
+
+---
+
+## 2.2 - Custom Roles/On-the-fly Roles 
+
+Roles that you create for your use case as an Admin. Please also see "Roles" below.
+
+---
+
+## 2.3 - Default Roles
+
+Roles that are installed by pRD automatically at the time you install pRD. Please also see "Roles" below.
+
+---
+
+## 2.4 - Dynamic Permissions
+
+Permissions that relate to viewing or moderating tables. These match the number of the table that you create so that you have one permission for moderating and one permission for viewing for each table that you create. They are created automatically when you create a table and deleted automatically when you delete a table.
+
+---
+
+## 2.5 - Founding Admin(istrator)
+
+The First User who is the Administrator, always the person that installed pRD or at least the account that was created at the time of the install.
+
+---
+
+## 2.6 - Global Features
+
+pRD functionality that makes wide sweeping changes for every user - with the exception of Language and Date and Time display settings that can be overriden by any user (including an Admin(istrator)) in their profile.
+
+---
+
+## 2.7 - Grants
+
+You can read grants as "gives" or "provides" - similar to everyday language!
+
+---
+
+## 2.8 - Modules
+
+Modules are collected groups of features that an Admin can turn on or off depending on how they want their pRD install to be used. Permissions relating to modules that are turned off disappear out of the permissions tab within Admin -> Site Settings -> Roles & Permissions automatically and reappear when the Module is turned back on.
+
+---
+
+## 2.9 - Permissions/Permissions Keys
+
+Permissions allow a user to do something or not do something - just like in every-day life - no different! The key part allows them to be called upon by Developers of pRD to do new things. Admins can't turn off their permissions, they get them all and permissions only disappear for them when they turn a module relating to that permission off.
+
+---
+
+## 2.10 - Role
+
+A group that you name whatever you like that you allocate permissions to. You then allocate users to these roles. Some roles are built into pRD - we call these default roles, you can also create custom roles.
+
+---
+
+## 2.11. Static Permissions
+
+Permissions that are written into everybody's install of pRD - no matter how you use it.
 
 ---
 
@@ -14,11 +83,19 @@ This How-to is written as a planned aid to Developers and Users alike in how Per
 
 2. If a permission is disabled or becomes irrelevant, it will not be visible in the navigation menu so, by reverse logic, if you don't see a Navigation Menu that you feel you should, please start by seeing if the Module is enabled in the Admin User Interface (in your web browser) and whether the permission has been granted to the Role that the User belongs to.
 
+3. That you have a basic understanding of Roles - a Role is a group of permissions. For the user to get ("inherit") the permissions, they must be made a member of the role group.
+
+4. Static Permissions: Global features (Settings, Audit Logs) are defined in db/permissions_registry.php.
+
+5. Dynamic Permissions: Table-scoped features (view_table_X, moderate_table_X) are generated/removed automatically when schema changes but never reused.
+
+6. The Golden Rule: The founding admin cannot be locked out, and modules must be enabled before their related permissions take effect.
+
 ---
 
 # 4. Built in Default Roles
 
-## pRD has four (4) built in Permission Roles at the time of Install: **
+## pRD has four (4) built in Default Permission Roles at the time of Install: **
 
 | Role | What the Role is Designed For | Anything Special? |
 | --- | --- | --- |
@@ -90,7 +167,7 @@ _*Note: Please replace `x` with your actual table number!_
 | Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
 | --- | --- | --- | --- | --- |
 | Moderate Table x | There will be a Moderate setting for each of the tables you have created. | Moderate Suggestions, Module: Moderation Workflow To Be Turned On | View Table x*, Moderate Suggestions, Module: Moderation Workflow to be turned on | moderate_table_x*
-| View Table 1 | There will be a setting for each of the tables that you have created. | Export Data | View As Guest and/or Access Data Entry | view_table_x* |
+| View Table x | There will be a setting for each of the tables that you have created. | Export Data | View As Guest and/or Access Data Entry | view_table_x* |
 
 _*Note: Please replace `x` with your actual table number!_
 
