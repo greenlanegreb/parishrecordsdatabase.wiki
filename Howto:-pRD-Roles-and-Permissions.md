@@ -93,4 +93,5 @@ _*Note: Please replace `x` with your actual table number!_
 | View Table 1 | There will be a setting for each of the tables that you have created. | Export Data | View As Guest and/or Access Data Entry | view_table_x* |
 
 _*Note: Please replace `x` with your actual table number!_
+
 Table Keys are created when you create a table and deleted when you delete a table but the key will always be a new number, for example, if you delete table 2 and create table 3, table 3 will always have a permissions key created in tandem with the new table number: view_table_3 and moderate_table_3 - not reusing view_table 2 and moderate_table_2 which will have been burnt and will never get reused.
