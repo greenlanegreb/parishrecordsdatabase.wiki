@@ -49,18 +49,42 @@ The following is a list of Permissions, what they do (in standard English) and s
 | Export Data | Grants Access For Role Members to Export Data on the Search Table  | None | View Table X | export_data|
 | Manage Audit Logs | Grants Access For a Role to The Audit Log Tab Within Settings  | None | TBC | manage_audit_logs |
 | Manage Columns | Grants Access for a Role to Manage Dynamic Columns Within Admin -> Manage Tables | None | Manage Tables Permission | manage_columns |
-| Manage Notices | Grants Access for a Role to Manage Notices Within Admin -> Settings -> Site Notices Tab | None | TBC | manage_notices |
+| Manage Notices | Grants Access for a Role to Manage Notices Within Admin -> Settings -> Site Notices Tab | None | None | manage_notices |
 | Manage Settings | Grants Access for a Role to Manage and View Settings in Admin -> Settings | Every Tab in Settings | None | manage_settings |
 | Manage Tables | Grants Access for a Role to Admin -> Manage Tables | Manage Columns | None | manage_tables |
 | Purge Audit Entry | Grants Access for a Role to a Purge Audit Entry button on a Record's History | None | None | purge_audit_entry |
 | View As Guest | Allows Viewing of the Search Page | None | View Table X | view_as_guest |
-| View Error Logs | Grants Access for a Role to View Error Logs Within Admin -> Settings -> Error Log Tab | TBC | TBC | view_error_logs |
+| View Error Logs | Grants Access for a Role to View Error Logs Within Admin -> Settings -> Error Log Tab | None | None | view_error_logs |
 | View User Full Names | Grants An Override of Individual User Preferences and Displays User's Full Names to people in that role | None | None | view_user_full_names |
 
- 
+## **Users and Gamification Module**
 
+| Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
+| --- | --- | --- |---|--|
+| Access Onboarding | Grants Access for a Role to Every User that is within the role being routed to the User Onboarding Wizard. | None | Module: User Management & Multi-User Access Being Turned on | access_onboarding |
+| Invite Users | Grants Access for a Role to Invite New Users (Register Them) | None | Module: User Management & Multi-User Access Being Turned on | invite_users |
+| Manage Users | Grants Access for a Role to Manage Existing Users (Reset Passwords, Disable 2FA etc) | None | Module: User Management & Multi-User Access Being Turned on | manage_users |
+| View Leaderboard | Grants Access for a Role to View Leaderboard (Who's done the most data entry and modding) | None | Module: User Management & Multi-User Access and Module: Leaderboard & Gamification being turned on | view_leaderboard |
 
-___
+## **Moderation Workflow**
 
+| Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
+| --- | --- | --- |---|--|
+| Access Suggest Edit | Grants Access for a Role to Suggest Edit functionality on records which then sends the suggestion to the Moderation Queue. | None | None | suggest_edit |
+| Moderate Suggestions | Grants Access for a Role to Moderation functionality | None | None | moderate_suggestions |
 
+## **Portals and Submissions Module**
 
+| Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
+| --- | --- | --- |---|---|
+| Manage Feedback | Grants Access for a Role to the Feedback Dashboard where Front End Feedback Forms Go | None | None | manage_feedback |
+| Manage Volunteers | Grants Access for a Role to the Volunteer Dashboard where Front End Volunteer application Forms Go | None | None | manage_volunteers |
+| Submit Feedback | Enables/Disables the Front End Feedback Form | None | None | submit_feedback |
+| Submit Volunteer | Enables/Disables the Front End Volunteer Application Form | None | None | submit_volunteer |
+
+## **Dynamic Tables and Records**
+
+| Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
+| --- | --- | --- | --- | --- |
+| Moderate Table 1 | There will be a setting for each of the tables you have created, not just Table 1. | Moderate Suggestions, Module: Moderation Workflow To Be Turned On | View Table 1, Moderate Suggestions, Module: Moderation Workflow to be turned on | 
+| View Table 1 | There will be a setting for each of the tables that you have created, not just Table 1. | TBC | TBC | TBC |
