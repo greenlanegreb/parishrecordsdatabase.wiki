@@ -46,16 +46,19 @@ The following is a list of Permissions, what they do (in standard English) and s
 | --- | --- | --- |---|--|
 | Access Data Entry | Grants Access For Role Members to Use The Data Entry Module  | None | None | access_data_entry |
 | Access Profile | Grants Access For Role Members to View and Set User Settings In Their Profile | None | None | access_profile |
-| Export Data | Grants Access For Role Members to Export Data on the Search Table  | None | View Table X | export_data|
+| Export Data | Grants Access For Role Members to Export Data on the Search Table  | None | View Table X* | export_data|
 | Manage Audit Logs | Grants Access For a Role to The Audit Log Tab Within Settings  | None | None | manage_audit_logs |
 | Manage Columns | Grants Access for a Role to Manage Dynamic Columns Within Admin -> Manage Tables | None | Manage Tables Permission | manage_columns |
 | Manage Notices | Grants Access for a Role to Manage Notices Within Admin -> Settings -> Site Notices Tab | None | None | manage_notices |
 | Manage Settings | Grants Access for a Role to Manage and View Settings in Admin -> Settings | Every Tab in Settings | None | manage_settings |
 | Manage Tables | Grants Access for a Role to Admin -> Manage Tables | Manage Columns | None | manage_tables |
 | Purge Audit Entry | Grants Access for a Role to a Purge Audit Entry button on a Record's History | None | None | purge_audit_entry |
-| View As Guest | Allows Viewing of the Search Page | None | View Table X | view_as_guest |
+| View As Guest | Allows Viewing of the Search Page | None | View Table X* | view_as_guest |
 | View Error Logs | Grants Access for a Role to View Error Logs Within Admin -> Settings -> Error Log Tab | None | None | view_error_logs |
 | View User Full Names | Grants An Override of Individual User Preferences and Displays User's Full Names to people in that role | None | None | view_user_full_names |
+
+_*Note: Please replace `x` with your actual table number!_
+
 
 ## **Users and Gamification Module**
 
@@ -86,5 +89,8 @@ The following is a list of Permissions, what they do (in standard English) and s
 
 | Permission | What the Permission Does | This Permission is Required by | This Permission Requires | Dev Key |
 | --- | --- | --- | --- | --- |
-| Moderate Table 1 | There will be a setting for each of the tables you have created, not just Table 1. | Moderate Suggestions, Module: Moderation Workflow To Be Turned On | View Table 1, Moderate Suggestions, Module: Moderation Workflow to be turned on | 
-| View Table 1 | There will be a setting for each of the tables that you have created, not just Table 1. | Export Data | View As Guest and/or Access Data Entry | TBC |
+| Moderate Table x | There will be a Moderate setting for each of the tables you have created. | Moderate Suggestions, Module: Moderation Workflow To Be Turned On | View Table x*, Moderate Suggestions, Module: Moderation Workflow to be turned on | moderate_table_x*
+| View Table 1 | There will be a setting for each of the tables that you have created. | Export Data | View As Guest and/or Access Data Entry | view_table_x* |
+
+_*Note: Please replace `x` with your actual table number!_
+Table Keys are created when you create a table and deleted when you delete a table but the key will always be a new number, for example, if you delete table 2 and create table 3, table 3 will always have a permissions key created in tandem with the new table number: view_table_3 and moderate_table_3 - not reusing view_table 2 and moderate_table_2 which will have been burnt and will never get reused.
