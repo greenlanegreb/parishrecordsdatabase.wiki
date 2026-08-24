@@ -22,15 +22,15 @@ As with all of pRD's Howto articles and other documentation, if you consider tha
 
 _This section is only relevant if you are testing the installer. You will need a separate MySQL/MariaDB database at the ready. Please ensure that you use coalition UTF8MB4_
 
-1. please `cp -r` (copy recursive(ly)) your main prd instance into a test directory - the name of that test directory is wholly your choice and pRD is designed so it can be installed where you like so it doesn't matter how deep you install it or whether you install it in your top level website hosting directory. We'll call the newly copied directory the "test install". You should **not** be deleting any files out of your main pRD instance for this exercise.
+1. please `cp -r` (copy recursive(ly)) your main pRD instance into a test directory - the name of that test directory is wholly your choice and pRD is designed so it can be installed where you like so it doesn't matter how deep you install it or whether you install it in your top level website hosting directory. We'll call the newly copied directory the "test install". You should **not** be deleting any files out of your main pRD instance for this exercise.
 
 2. In your **test install** (the new copied one) - please delete `config_local.php` (the installer will rewrite this for you correctly).
 
-3. In your **test install** (the new copied one) - Please delete `INSTALL_LOCK` from your /db directory (this file stops the installer running twice by accident!).  
+3. In your **test install** (the new copied one) - Please delete `INSTALL_LOCK` from your /db directory (this file stops the installer running twice by accident and the Installer will write a new one for you!).  
 
 4. You should then be able to run [testcopydirectory]/testinstall/install (please replace `testcopydirectory` with whatever you called your testcopydirectory). 
 
-Please Note: there is a `CONTRIBUTING.md` and a 'README.md` in the code repo for further info.
+Please Note: there is a `CONTRIBUTING.md` and a `README.md` in the code repo for further info but please don't attempt to clone a second install from GitHub - it gets messy and complicated if you're working in the same  website hosting user account:-)
 
 ---
 ## 3. Standard Testing Checklist
