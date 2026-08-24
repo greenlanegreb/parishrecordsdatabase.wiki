@@ -8,7 +8,7 @@ As with all of pRD's Howto articles and other documentation, if you consider tha
 ---
 
 ## 1. Before You Test (Prerequisites)
-* **Environment:** Please make sure that you are testing on the correct staging or local URL - this is particularly important if you are doing install-related testing. We've added a new section (immediately below this one) for how to make a live pRD instance into a test copy for new install testing. This will hopefully prove useful for those with limited resources available for testing.
+* **Environment:** Please make sure that you are testing on the correct staging or local URL - this is particularly important if you are doing install-related testing. We've added a new section (immediately below this one) for how to create a copy of a live pRD instance and make that second copy into a test copy for new install testing. This will hopefully prove useful for those with limited resources available for testing.
 
 * **Access:** Please ensure you are logged in with the correct user role (e.g., Administrator vs. User vs. Custom Role) depending on what you are testing and please ensure that you test each issue against both built-in roles and custom roles that you create on-the-fly.
 
