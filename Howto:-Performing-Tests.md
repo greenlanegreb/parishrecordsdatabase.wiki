@@ -5,7 +5,7 @@ Welcome to the testing guide for the **pRD**. This document outlines how we test
 
 As with all of pRD's Howto articles and other documentation, if you consider that something is confusing or missing, please check for an existing [issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues), if your issue is not already covered, please [raise a new issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues) by selecting the Documentation Option and we'll do our best to resolve it.
 
-_Other resources: [Please Check out our pRD Roles and Permissions HowTo](https://github.com/greenlanegreb/parishrecordsdatabase/wiki/Howto:-pRD-Roles-and-Permissions)._
+_Other resources: [Please Check out our Essential Linux Commands HowTo](https://github.com/greenlanegreb/parishrecordsdatabase/wiki/Howto:-Essential-Linux-Terminal-Commands)._
 
 ---
 
