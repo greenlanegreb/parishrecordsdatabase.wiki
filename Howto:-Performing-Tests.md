@@ -8,7 +8,7 @@ As with all of pRD's Howto articles and other documentation, if you consider tha
 ---
 
 ## 1. Before You Test (Prerequisites)
-* **Environment:** Please make sure that you are testing on the correct staging or local URL - this is particularly important if you are doing install-related testing.
+* **Environment:** Please make sure that you are testing on the correct staging or local URL - this is particularly important if you are doing install-related testing. We've added a new section (immediately below this one) for how to make a live pRD instance into a test copy for new install testing. This will hopefully prove useful for those with limited resources available for testing.
 
 * **Access:** Please ensure you are logged in with the correct user role (e.g., Administrator vs. User vs. Custom Role) depending on what you are testing and please ensure that you test each issue against both built-in roles and custom roles that you create on-the-fly.
 
@@ -18,17 +18,34 @@ As with all of pRD's Howto articles and other documentation, if you consider tha
 
 ---
 
-## 2. Standard Testing Checklist
+## 2. How to make a live pRD instance into a test copy for new install testing
+
+_This section is only relevant if you are testing the installer. You will need a separate MySQL/MariaDB database at the ready. Please ensure that you use coalition UTF8MB4_
+
+1. please `cp -r` (copy recursive(ly)) your main prd instance into a test directory - the name of that test directory is wholly your choice and pRD is designed so it can be installed where you like so it doesn't matter how deep you install it or whether you install it in your top level website hosting directory. We'll call the newly copied directory the "test install". You should **not** be deleting any files out of your main pRD instance for this exercise.
+
+2. In your **test install** (the new copied one) - please delete `config_local.php` (the installer will rewrite this for you correctly).
+
+3. In your **test install** (the new copied one) - Please delete `INSTALL_LOCK` from your /db directory (this file stops the installer running twice by accident!).  
+
+4. You should then be able to run [testcopydirectory]/testinstall/install (please replace `testcopydirectory` with whatever you called your testcopydirectory). 
+
+Please Note: there is a `CONTRIBUTING.md` and a 'README.md` in the code repo for further info.
+
+---
+## 3. Standard Testing Checklist
 When you are ready to test a ticket, please run through these standard steps:
 
 - [ ] **Functional Test:** Does the feature or fix do what it is supposed to do? 
 - [ ] **Edge Cases:** What happens if you leave fields blank, enter invalid data, or try to break it?
 - [ ] **UI / Visual Check:** Does it look correct on both desktop and mobile? (Check for overlapping text or misaligned buttons).
-- [ ] **Permissions Check:** If a standard user should be able to access this, can they? Or, if it is supposed to be restricted, is it properly restricted?
+- [ ] **Permissions Check:** In addition to the Administrative User being able to access and use the functionality, if a standard user should be able to access the functionality, can they? Can a Custom Role you've created do it too? Or, if the functionality is supposed to be restricted, is it properly restricted per role?
+
+_Other resources: Please check out our Roles and Permissions wiki._
 
 ---
 
-## 3. How to Report Back
+## 4. How to Report Back
 Once you have finished testing an issue, please update the checklist at the top of the GitHub Issue:
 
 1. Please go to the relevant **Bug, Documentation, Feature or Extended Feature or Language Issue**.
@@ -41,7 +58,7 @@ Once you have finished testing an issue, please update the checklist at the top 
  - [ ] **Test[s] Failed:** _(action allocated to)_ [@greenlanegreb] **OR**
  - [ ] **Test[s] Passed** _(action allocated to)_ [@greenlanegreb]
 
-
+_Please Note: Please don't remove previous ticks. These give us a historical quick view of the issue history!_
 
 3. **If your test[s] pass[es]:** Please check the `Test Passed` box by putting in an X into the []. Please **also** add the black `test-status: passed` Label and Remove the black `test-status: on-test` Label.
 
