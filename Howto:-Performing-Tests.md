@@ -24,9 +24,9 @@ _This section is only relevant if you are testing the installer. You will need a
 
 1. please `cp -r` (copy recursive(ly)) your main pRD instance into a test directory - the name of that test directory is wholly your choice and pRD is designed so it can be installed where you like so it doesn't matter how deep you install it or whether you install it in your top level website hosting directory. We'll call the newly copied directory the "test install". You should **not** be deleting any files out of your main pRD instance for this exercise.
 
-2. In your **test install** (the new copied one) - please delete `config_local.php` (the installer will rewrite this for you correctly).
+2. In your **test install** (the new copied one) - please delete (rm) `config_local.php` (the installer will rewrite this for you correctly).
 
-3. In your **test install** (the new copied one) - Please delete `INSTALL_LOCK` from your /db directory (this file stops the installer running twice by accident and the Installer will write a new one for you!).  
+3. In your **test install** (the new copied one) - Please delete (rm) `INSTALL_LOCK` from your [testcopydirectory]/db directory (this file stops the installer running twice by accident and the Installer will write a new one for you!).  
 
 4. You should then be able to run [testcopydirectory]/testinstall/install (please replace `testcopydirectory` with whatever you called your testcopydirectory). 
 
