@@ -5,6 +5,8 @@ Welcome to the testing guide for the **pRD**. This document outlines how we test
 
 As with all of pRD's Howto articles and other documentation, if you consider that something is confusing or missing, please check for an existing [issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues), if your issue is not already covered, please [raise a new issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues) by selecting the Documentation Option and we'll do our best to resolve it.
 
+_Other resources: [Please Check out our pRD Roles and Permissions HowTo](https://github.com/greenlanegreb/parishrecordsdatabase/wiki/Howto:-pRD-Roles-and-Permissions)._
+
 ---
 
 ## 1. Before You Test (Prerequisites)
@@ -41,7 +43,7 @@ When you are ready to test a ticket, please run through these standard steps:
 - [ ] **UI / Visual Check:** Does it look correct on both desktop and mobile? (Check for overlapping text or misaligned buttons).
 - [ ] **Permissions Check:** In addition to the Administrative User being able to access and use the functionality, if a standard user should be able to access the functionality, can they? Can a Custom Role you've created do it too? Or, if the functionality is supposed to be restricted, is it properly restricted per role?
 
-_Other resources: Please check out our Roles and Permissions wiki._
+_Other resources: [Please Check out our pRD Roles and Permissions HowTo](https://github.com/greenlanegreb/parishrecordsdatabase/wiki/Howto:-pRD-Roles-and-Permissions)._
 
 ---
 
