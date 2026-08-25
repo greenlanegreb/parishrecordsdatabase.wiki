@@ -89,7 +89,9 @@ Permissions that are written into everybody's install of pRD - no matter how you
 
 5. Dynamic Permissions: Table-scoped features (view_table_X, moderate_table_X) are generated/removed automatically when schema changes but never reused.
 
-6. The Golden Rule: The founding admin cannot be locked out, and modules must be enabled before their related permissions take effect.
+6. If you are somebody who would just like to use pRD on your own, without a team of Volunteers/Collaborators, (we internally call this "Lone Admin Mode"), and you choose to turn the Moderation Workflow module off, you'll need to rely on the edit_records permission instead because, ordinarily, edits are by suggestion and, when an edit is suggested, it ordinarily lands in the Moderation section for final approval. The edit_records permission grants an override to allow you to directly edit a record. You can use the edit_records permission with or without the Moderation Workflow turned on. This provides the choice to an Admin as to whether they want to be held to standards by other Collaborators or they may wish to be King of the Castle - your choice!
+
+7. The Golden Rule: The founding admin cannot be locked out, and modules must be enabled before their related permissions take effect.
 
 ---
 
