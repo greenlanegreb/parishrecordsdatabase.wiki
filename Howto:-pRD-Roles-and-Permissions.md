@@ -2,7 +2,7 @@
 
 This How-to was last updated on 25 August 2026 at 15:30BST. 
 
-This How-to is written as a planned aid to Developers and New Users alike in how Permissions Work within PRD. 
+This How-to is written as a planned aid to Developers and New Users alike in how Permissions Work within pRD. 
 
 We apologise in advance if it comes across a touch patronising but we write this with the assumption that a pRD user is starting from the ground up and has no web development experience - we all started somewhere :)
 
