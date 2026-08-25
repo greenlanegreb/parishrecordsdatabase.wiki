@@ -107,11 +107,11 @@ Permissions that are written into everybody's install of pRD - no matter how you
 | Guest | This is a Visitor Who is not logged in | You can either totally hide everything from them or you can choose to allow the guest to View tables (per table), Whether they can Download Data and Whether they can view the Leaderboard (if the Users and Leaderboard Modules are Enabled).|
 | On-the-fly Roles | Whatever You Want this role/these roles to do | You can create as many of them as you like, name them what you like and allocate whatever permissions you want. We wanted pRD to be flexible to your use case, not for you to have to appease us.|
 
-Because a successful login is hard-coded to route to the Data Entry view, if the Data Entry permission is not granted to the role that your logged in user belongs to, then you should expect to see a 403 (permission denied) error when that user lands logged in. 
+Note: In the most recent code, the authentication workflow has been improved to allow for need to know information roles where data should be private but where a role should not have data entry access. If the access_data_entry permission is not available to the role, it will not show in the navigation menu and, instead, a smarter evaluation of the permissions allocated to such a role will determine the landing page that they end up on, upon login. The data entry route is no longer hard coded and authentication is no longer dumb to the Admin's logical intentions around what a role should have access to, vastly reducing the potential for the end user to land on a deiberately vague 403 (deliberately vague for security purposes).
 
-It is set like this on the basis that it is presumed across pRD (whether rightly or wrongly, that's for you to decide!) that a Moderator who has permission to manage data and amend data can not harm the Admin's goals when using pRD by having access to the Data Entry dialogue. In other words, the Moderator effectively can enter data entry (by means of overriding Suggest Edits) in their Moderation area anyway and an Admin has all permissions). The least you'd want a logged in user to do is to enter data entry. A guest can be set to view data, with or without export capabilities) without logging in at all (as defined by the Guest role).
+Note: In the recent code, onboarding and profile are now set by default on custom roles. They can be unticked by an Admin in the Roles and Permissions Matrix for any role other than the built in Administration role. If Admins want an Administration role without certain permissions that are hard baked into the default Admin role, they can create a second Administrative role (naturally with a slightly different and sensible name) and grant that second role the permissions they so wish.
 
-A User - perhaps not the best wording - should be read as "Data Entry User". 
+The default "User" role - perhaps not the best wording - should be read as "Data Entry User". 
 
 ---
 
