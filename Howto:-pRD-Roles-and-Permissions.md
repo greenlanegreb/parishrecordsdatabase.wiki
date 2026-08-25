@@ -1,6 +1,6 @@
 # 1. Introduction
 
-This How-to was last updated on 20 August 2026 at 11:55BST. 
+This How-to was last updated on 25 August 2026 at 15:30BST. 
 
 This How-to is written as a planned aid to Developers and New Users alike in how Permissions Work within PRD. 
 
@@ -123,6 +123,8 @@ The following is a list of Permissions, what they do (in standard English) and s
 | --- | --- | --- |---|--|
 | Access Data Entry | Grants Access For Role Members to Use The Data Entry Module  | None | None | access_data_entry |
 | Access Profile | Grants Access For Role Members to View and Set User Settings In Their Profile | None | None | access_profile |
+| Delete Records | Grants Access For Role Members to Delete Records  | None | View Table X* | delete_records|
+| Edit Records | Grants Access For Role Members to Direct Edit Records Without Going Through Moderation Workflow Module  | None | View Table X* | edit_records|
 | Export Data | Grants Access For Role Members to Export Data on the Search Table  | None | View Table X* | export_data|
 | Manage Audit Logs | Grants Access For a Role to The Audit Log Tab Within Settings  | None | None | manage_audit_logs |
 | Manage Columns | Grants Access for a Role to Manage Dynamic Columns Within Admin -> Manage Tables | None | Manage Tables Permission | manage_columns |
