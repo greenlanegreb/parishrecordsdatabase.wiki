@@ -103,15 +103,13 @@ Permissions that are written into everybody's install of pRD - no matter how you
 | --- | --- | --- |
 | Administrator | Grants all pRD Powers (OK, Permissions!)  | The First Administrator Has All Permissions and Cannot Remove Them |
 | Moderator | Can Pick up Suggest Edits, Approve/Decline Them and Override Them | They are the next most powerful role after Administrator by default. |
-| User | Can Access the Data Entry Module and Enter Data | Not really! |
-| Guest | This is a Visitor Who is not logged in | You can either totally hide everything from them or you can choose to allow the guest to View tables (per table), Whether they can Download Data and Whether they can view the Leaderboard (if the Users and Leaderboard Modules are Enabled).|
+| Data Entry User | Can Access the Data Entry Module and Enter Data | Not really! |
+| Public Visitor | This is a Visitor Who is not logged in | You can either totally hide everything from them or you can choose to allow the public visitor to View tables (per table), Whether they can Download Data and Whether they can view the Leaderboard (if the Users and Leaderboard Modules are Enabled).|
 | On-the-fly Roles | Whatever You Want this role/these roles to do | You can create as many of them as you like, name them what you like and allocate whatever permissions you want. We wanted pRD to be flexible to your use case, not for you to have to appease us.|
 
 Note: In the most recent code, the authentication workflow has been improved to allow for need to know information roles where data should be private but where a role should not have data entry access. If the access_data_entry permission is not available to the role, it will not show in the navigation menu and, instead, a smarter evaluation of the permissions allocated to such a role will determine the landing page that they end up on, upon login. The data entry route is no longer hard coded and authentication is no longer dumb to the Admin's logical intentions around what a role should have access to, vastly reducing the potential for the end user to land on a deiberately vague 403 (deliberately vague for security purposes).
 
 Note: In the recent code, onboarding and profile are now set by default on custom roles. They can be unticked by an Admin in the Roles and Permissions Matrix for any role other than the built in Administration role. If Admins want an Administration role without certain permissions that are hard baked into the default Admin role, they can create a second Administrative role (naturally with a slightly different and sensible name) and grant that second role the permissions they so wish.
-
-The default "User" role - perhaps not the best wording - should be read as "Data Entry User". 
 
 ---
 
