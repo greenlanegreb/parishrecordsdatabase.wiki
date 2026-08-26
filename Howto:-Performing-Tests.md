@@ -1,5 +1,5 @@
 # PRD Testing Guide & Instructions
-(Document Last Updated: 24 August 2026 at 14:30BST)
+(Document Last Updated: 26 August 2026 at 14:30BST)
 
 Welcome to the testing guide for the **pRD**. This document outlines how we test new updates, bug fixes, and features to ensure everything runs smoothly before going live. Firstly, We'd like to thank you for your time and help in contributing to pRD!
 
@@ -12,7 +12,7 @@ _Other resources: [Please Check out our Essential Linux Commands HowTo](https://
 ## 1. Before You Test (Prerequisites)
 * **Environment:** Please make sure that you are testing on the correct staging or local URL - this is particularly important if you are doing install-related testing. We've added a new section (immediately below this one) for how to create a copy of a live pRD instance and make that second copy into a test copy for new install testing. This will hopefully prove useful for those with limited resources available for testing.
 
-* **Access:** Please ensure you are logged in with the correct user role (e.g., Administrator vs. User vs. Custom Role) depending on what you are testing and please ensure that you test each issue against both built-in roles and custom roles that you create on-the-fly.
+* **Access:** Please ensure you are logged in with the correct user role (e.g., Administrator vs. Data Entry User vs. Custom Role) depending on what you are testing and please ensure that you test each issue against both built-in roles and custom roles that you create on-the-fly.
 
 * **Check the Issue:** Please carefully read the GitHub Issue concerned to understand what specific fix or feature is being evaluated.
 
