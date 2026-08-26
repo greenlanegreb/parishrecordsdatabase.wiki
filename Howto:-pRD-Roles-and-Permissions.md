@@ -6,6 +6,10 @@ This How-to is written as a planned aid to Developers and New Users alike in how
 
 We apologise in advance if it comes across a touch patronising but we write this with the assumption that a pRD user is starting from the ground up and has no web development experience - we all started somewhere :)
 
+Thanks to the wonderful GitHub implementation of the Markdown language (that this article is written in), you can either read the whole howto, if you'd like to, or you can jump to the relevant section that interests you or where you are looking for a refresher from the "pages" block (that is on the top right of this guide, on a desktop computer using a Web Browser). I'm not sure where it is on a mobile or a tablet device yet!
+
+As with all of PRD's Howto articles and other documentation, if you consider that something is confusing or missing, please check for an existing [issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues), if your issue is not already covered, please [raise a new issue](https://github.com/greenlanegreb/parishrecordsdatabase/issues) by selecting the Documentation Option and we'll do our best to resolve it.
+
 <br>
 
 # 2. Glossary of Terms Used
