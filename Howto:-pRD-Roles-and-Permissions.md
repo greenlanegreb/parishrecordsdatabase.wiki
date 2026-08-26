@@ -1,6 +1,6 @@
 # 1. Introduction
 
-This How-to was last updated on 25 August 2026 at 15:30BST. 
+This How-to was last updated on 26 August 2026 at 15:30BST. 
 
 This How-to is written as a planned aid to Developers and New Users alike in how Permissions Work within pRD. 
 
@@ -123,8 +123,8 @@ The following is a list of Permissions, what they do (in standard English) and s
 | --- | --- | --- |---|--|
 | Access Data Entry | Grants Access For Role Members to Use The Data Entry Module  | None | None | access_data_entry |
 | Access Profile | Grants Access For Role Members to View and Set User Settings In Their Profile | None | None | access_profile |
-| Delete Records | Grants Access For Role Members to Delete Records  | None | View Table X* | delete_records|
-| Edit Records | Grants Access For Role Members to Direct Edit Records Without Going Through Moderation Workflow Module  | None | View Table X* | edit_records|
+| Direct Delete Records | Grants Access For Role Members to Delete Records  | None | View Table X* | delete_records|
+| Direct Edit and Merge Records | Grants Access For Role Members to Direct Edit and/or Merge Records Without Going Through Moderation Workflow Module  | None | View Table X* | edit_records|
 | Export Data | Grants Access For Role Members to Export Data on the Search Table  | None | View Table X* | export_data|
 | Manage Audit Logs | Grants Access For a Role to The Audit Log Tab Within Settings  | None | None | manage_audit_logs |
 | Manage Columns | Grants Access for a Role to Manage Dynamic Columns Within Admin -> Manage Tables | None | Manage Tables Permission | manage_columns |
@@ -132,7 +132,7 @@ The following is a list of Permissions, what they do (in standard English) and s
 | Manage Settings | Grants Access for a Role to Manage and View Settings in Admin -> Settings | Every Tab in Settings | None | manage_settings |
 | Manage Tables | Grants Access for a Role to Admin -> Manage Tables | Manage Columns | None | manage_tables |
 | Purge Audit Entry | Grants Access for a Role to a Purge Audit Entry button on a Record's History | None | None | purge_audit_entry |
-| View As Guest | Allows Viewing of the Search Page | None | View Table X* | view_as_guest |
+| Public Catalogue (Home Page Search) | Allows Viewing of the Search Page | None | View Table X* | view_as_guest |
 | View Error Logs | Grants Access for a Role to View Error Logs Within Admin -> Settings -> Error Log Tab | None | None | view_error_logs |
 | View User Full Names | Grants An Override of Individual User Preferences and Displays User's Full Names to people in that role | None | None | view_user_full_names |
 
